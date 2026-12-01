@@ -150,7 +150,7 @@
               "dmxChannels": 70
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 19.5,
           "powerWatt": 1240,
           "luminousFluxLumen": 41000,
           "manualUrl": "https://shop.solotech.com/products/acme-gemini-dual-purpose-led-lighting-fixture",
@@ -207,7 +207,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.9,
           "powerWatt": 0,
           "luminousFluxLumen": 13600,
           "manualUrl": "https://en.acmelighting.com/item/GEIST-BEAM",
@@ -576,7 +576,7 @@
               "dmxChannels": 70
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.3,
           "powerWatt": 420,
           "luminousFluxLumen": 0,
           "manualUrl": "https://en.acmelighting.com/",
@@ -658,7 +658,7 @@
               "dmxChannels": 34
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 24.6,
           "powerWatt": 0,
           "luminousFluxLumen": 20000,
           "manualUrl": "https://en.acmelighting.com/item/GEIST-BSWF",
@@ -1550,7 +1550,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/wp-content/uploads/2022/10/ADB_Eurorack_60_Dimswitch_datasheet.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1lILbS0pF6Tc0MAsZYGX4D-KJsU3aRa2i/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -2124,7 +2124,7 @@
               "dmxChannels": 203
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 18.3,
           "powerWatt": 780,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.adj.com/products/jolt-mfx-360",
@@ -2136,7 +2136,7 @@
           "type": "LED Bar",
           "name": "Jolt Bar FX",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 6.3,
           "powerWatt": 340,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.adj.com/jolt-bar-fx",
@@ -2181,7 +2181,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.6,
           "powerWatt": 450,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.adj.com/products/hydro-beam-cmy",
@@ -2247,7 +2247,7 @@
               "dmxChannels": 237
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.5,
           "powerWatt": 400,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.adj.com/products/vizi-fx7",
@@ -2272,7 +2272,7 @@
               "dmxChannels": 31
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.2,
           "powerWatt": 450,
           "luminousFluxLumen": 15800,
           "manualUrl": "https://www.adj.com/products/focus-cmy-compact",
@@ -2357,7 +2357,7 @@
           "type": "Strobe",
           "name": "Jolt Panel FX",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 6.3,
           "powerWatt": 340,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.adj.com/jolt-panel-fx",
@@ -2416,6 +2416,35 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "LED Bar",
+          "name": "PixColor",
+          "modes": [
+            {
+              "name": "190 channel",
+              "dmxChannels": 190
+            },
+            {
+              "name": "20 channel",
+              "dmxChannels": 20
+            },
+            {
+              "name": "47 channel",
+              "dmxChannels": 47
+            },
+            {
+              "name": "9 channel",
+              "dmxChannels": 9
+            }
+          ],
+          "weightKilogram": 3.6,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1HkndQ5If8WeGaTI4DpKiyU5WNRTXjcax/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Spot",
           "name": "SPOT180LED",
           "modes": [
@@ -2467,6 +2496,18 @@
           "manualUrl": "https://afx-light.com/gb/wash-moving-head/720-BEEDREAM760-FC-5420047142351.html",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Wash",
+          "name": "iColor 210Z",
+          "modes": [],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1eq8c-f9y1dPWgVjmTRvPGwu3oTHKU4Wf/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -2545,7 +2586,7 @@
               "dmxChannels": 22
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 16.1,
           "powerWatt": 350,
           "luminousFluxLumen": 0,
           "manualUrl": "https://algam-lighting.com/fr/beam/1545-mb200-3700166377233.html",
@@ -2566,7 +2607,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.02,
           "powerWatt": 350,
           "luminousFluxLumen": 0,
           "manualUrl": "https://algam-lighting.com/fr/content/12-projecteurs-asservis",
@@ -2730,7 +2771,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 300,
           "luminousFluxLumen": 0,
           "manualUrl": "https://algam-lighting.com/fr/wash/1549-mw19x15zx-3700166377462.html",
@@ -2899,7 +2940,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.altmanlighting.com/wp-content/uploads/2022/06/PHX_LED_USER_MANUAL_49-0221_20220613-compressed.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1VO2KyCGsr586n39S7cGKFWgxc_4Nw5Ye/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -4001,7 +4042,7 @@
             }
           ],
           "weightKilogram": 0.433,
-          "powerWatt": 0,
+          "powerWatt": 16.5,
           "luminousFluxLumen": 394,
           "manualUrl": "https://astera-led.com/products/solabulb/",
           "dmxChartUrl": "https://astera-led.com/products/solabulb/downloads/",
@@ -4255,7 +4296,7 @@
               "dmxChannels": 5
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.4,
           "powerWatt": 160,
           "luminousFluxLumen": 0,
           "manualUrl": "https://astera-led.com/products/ax2-pixelbar/",
@@ -4352,7 +4393,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.5,
           "powerWatt": 49,
           "luminousFluxLumen": 2230,
           "manualUrl": "https://astera-led.com/products/ax2-pixelbar/",
@@ -4515,7 +4556,7 @@
           "manualUrl": "https://astera-led.com/products/ax1-pixeltube/",
           "dmxChartUrl": "https://astera-led.com/wp-content/uploads/AX1_PixelTube_DMX_Profiles_V1.pdf",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1TQ9z_QDqepWKf93NeAWUCmvN9BCikC3q/view"
         },
         {
           "type": "LED Tube",
@@ -4711,7 +4752,7 @@
               "dmxChannels": 128
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 2.9,
           "powerWatt": 92,
           "luminousFluxLumen": 5800,
           "manualUrl": "https://astera-led.com/products/hyperion-tube/",
@@ -4873,8 +4914,8 @@
           "luminousFluxLumen": 2900,
           "manualUrl": "https://astera-led.com/products/titan/",
           "dmxChartUrl": "https://astera-led.com/wp-content/uploads/FP1_Titan_Tube_DMX_Profiles_V1.pdf",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1BgwM7crZ9ebiE5Dw-q0fqbNTQiOuCvvE/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1Tb5Q81qEqbSdBK7XcSqLgjjg8uYjqDHW/view"
         },
         {
           "type": "Panel",
@@ -4950,7 +4991,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 1.12,
           "powerWatt": 20,
           "luminousFluxLumen": 475,
           "manualUrl": "https://astera-led.com/products/pixelbrick/",
@@ -5028,7 +5069,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 3.4,
           "powerWatt": 0,
           "luminousFluxLumen": 1413,
           "manualUrl": "https://astera-led.com/products/ax5-triplepar/",
@@ -5184,7 +5225,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.1,
           "powerWatt": 0,
           "luminousFluxLumen": 1675,
           "manualUrl": "https://astera-led.com/products/ax7-spotlite/",
@@ -5292,7 +5333,7 @@
               "dmxChannels": 33
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 200,
           "luminousFluxLumen": 0,
           "manualUrl": "",
@@ -5309,7 +5350,7 @@
               "dmxChannels": 35
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.6,
           "powerWatt": 0,
           "luminousFluxLumen": 5000,
           "manualUrl": "",
@@ -5351,7 +5392,7 @@
               "dmxChannels": 43
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.4,
           "powerWatt": 660,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.ayrton.eu/produit/rawbeam-350/",
@@ -5377,8 +5418,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.ayrton.eu/produit/cobra/",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1Pef2-Wu1zdTlDwVT4IbHKKn9RGqyLehe/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1ISA91t8IHVEvY-DVDIvZnuEJl7IIXtMn/view"
         },
         {
           "type": "Beam Spot",
@@ -5393,7 +5434,7 @@
               "dmxChannels": 35
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 30.7,
           "powerWatt": 480,
           "luminousFluxLumen": 0,
           "manualUrl": "",
@@ -5410,12 +5451,86 @@
               "dmxChannels": 49
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 31.5,
           "powerWatt": 700,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.ayrton.eu/produit/naja/",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "LED Bar",
+          "name": "Arcaline 2 3G CTC",
+          "modes": [
+            {
+              "name": "Mode 1",
+              "dmxChannels": 2
+            },
+            {
+              "name": "Mode 2",
+              "dmxChannels": 3
+            },
+            {
+              "name": "Mode 3",
+              "dmxChannels": 5
+            },
+            {
+              "name": "Mode 4",
+              "dmxChannels": 4
+            },
+            {
+              "name": "Mode 5",
+              "dmxChannels": 5
+            },
+            {
+              "name": "Mode 6",
+              "dmxChannels": 7
+            }
+          ],
+          "weightKilogram": 7.9,
+          "powerWatt": 100,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1drw7U14SNmBo8Wu4NFPSkfO711nvS57a/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "LED Bar",
+          "name": "Arcaline 2 3G Full Color",
+          "modes": [
+            {
+              "name": "Mode 1",
+              "dmxChannels": 4
+            },
+            {
+              "name": "Mode 2",
+              "dmxChannels": 5
+            },
+            {
+              "name": "Mode 3",
+              "dmxChannels": 7
+            },
+            {
+              "name": "Mode 4",
+              "dmxChannels": 8
+            },
+            {
+              "name": "Mode 5",
+              "dmxChannels": 9
+            },
+            {
+              "name": "Mode 6",
+              "dmxChannels": 11
+            }
+          ],
+          "weightKilogram": 7.9,
+          "powerWatt": 100,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1drw7U14SNmBo8Wu4NFPSkfO711nvS57a/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -5552,7 +5667,7 @@
               "dmxChannels": 43
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.4,
           "powerWatt": 660,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.ayrton.eu/produit/rawbeam-350/",
@@ -5581,7 +5696,7 @@
               "dmxChannels": 150
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.6,
           "powerWatt": 1450,
           "luminousFluxLumen": 25000,
           "manualUrl": "https://www.ayrton.eu/wp-content/uploads/2026/05/Nando1202_Web_EN_V111.pdf",
@@ -5603,8 +5718,8 @@
           "luminousFluxLumen": 55000,
           "manualUrl": "https://www.ayrton.eu/wp-content/uploads/2025/11/EAGLESTRIKE-Specification-Sheet-V4.pdf",
           "dmxChartUrl": "https://www.ayrton.eu/wp-content/uploads/2025/11/EagleStrike_DMX_V103.pdf",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1Y64CmY4hO167vMJo_If-2r00foVD7Fdp/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1-ZSTIzERJqGoOs3jztnuJQWz2v-UZCUl/view"
         },
         {
           "type": "Profile",
@@ -5824,7 +5939,7 @@
               "dmxChannels": 42
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 30.8,
           "powerWatt": 700,
           "luminousFluxLumen": 30000,
           "manualUrl": "",
@@ -5845,7 +5960,7 @@
               "dmxChannels": 42
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.5,
           "powerWatt": 630,
           "luminousFluxLumen": 20000,
           "manualUrl": "https://www.ayrton.eu/produit/stradale-profile/",
@@ -5891,7 +6006,7 @@
               "dmxChannels": 28
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 18.9,
           "powerWatt": 550,
           "luminousFluxLumen": 18000,
           "manualUrl": "https://www.ayrton.eu/produit/mistral/",
@@ -6029,7 +6144,7 @@
               "dmxChannels": 150
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.6,
           "powerWatt": 1450,
           "luminousFluxLumen": 25000,
           "manualUrl": "https://www.ayrton.eu/produit/nando-1202/",
@@ -6058,7 +6173,7 @@
               "dmxChannels": 37
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.6,
           "powerWatt": 550,
           "luminousFluxLumen": 11000,
           "manualUrl": "",
@@ -6079,7 +6194,7 @@
               "dmxChannels": 38
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 30.8,
           "powerWatt": 700,
           "luminousFluxLumen": 28000,
           "manualUrl": "",
@@ -6117,7 +6232,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 26.9,
           "powerWatt": 1500,
           "luminousFluxLumen": 63000,
           "manualUrl": "https://www.ayrton.eu/produit/wildsun-k9-wash/",
@@ -6138,7 +6253,7 @@
               "dmxChannels": 46
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.1,
           "powerWatt": 400,
           "luminousFluxLumen": 5200,
           "manualUrl": "https://www.ayrton.eu/produit/zonda-3-wash/",
@@ -6205,7 +6320,7 @@
               "dmxChannels": 22
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.7,
           "powerWatt": 1000,
           "luminousFluxLumen": 13500,
           "manualUrl": "",
@@ -6226,7 +6341,7 @@
               "dmxChannels": 34
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.9,
           "powerWatt": 220,
           "luminousFluxLumen": 2400,
           "manualUrl": "https://www.ayrton.eu/produit/minipanel-fx/",
@@ -6247,7 +6362,7 @@
               "dmxChannels": 79
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.1,
           "powerWatt": 400,
           "luminousFluxLumen": 5200,
           "manualUrl": "https://www.ayrton.eu/produit/zonda-3-fx/",
@@ -6378,7 +6493,7 @@
           "manualUrl": "https://betopperdj.com/search?q=CLB260-O",
           "dmxChartUrl": "https://cdn.shopify.com/s/files/1/0084/5230/9047/files/CLB260_User_manual.pdf",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1UaxI__bwewLKUqq9dGmjqupLwYI0FqsZ/view"
         },
         {
           "type": "Beam",
@@ -7136,7 +7251,7 @@
           "manualUrl": "https://betopperdj.com/search?q=LM1940",
           "dmxChartUrl": "https://cdn.shopify.com/s/files/1/0084/5230/9047/files/BETOPPER_LM1940_user_manual.pdf",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1st9TPEhGjTnqmciH-G8E0R2NSvkIT3hA/view"
         },
         {
           "type": "Wash",
@@ -7739,7 +7854,7 @@
               "dmxChannels": 512
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 2.1,
           "powerWatt": 1,
           "luminousFluxLumen": 0,
           "manualUrl": "https://briteq-lighting.com/wtr-dmx-transceiver-ip-mk2",
@@ -7789,7 +7904,7 @@
               "dmxChannels": 2
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 380,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/1512691/Briteq-Expo-Cannon.html",
@@ -8388,6 +8503,60 @@
           "manualUrl": "https://www.manualslib.com/manual/3853350/Briteq-Ldp-Colorstrip-24fc.html",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Moving Head",
+          "name": "BT-NONAMOVE",
+          "modes": [
+            {
+              "name": "18 channel",
+              "dmxChannels": 18
+            },
+            {
+              "name": "34 channel",
+              "dmxChannels": 34
+            },
+            {
+              "name": "5 channel",
+              "dmxChannels": 5
+            },
+            {
+              "name": "50 channel",
+              "dmxChannels": 50
+            }
+          ],
+          "weightKilogram": 13.5,
+          "powerWatt": 200,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1TcosT7BAT_wKrY0onx9i7OrPuxbucnWD/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Moving Head",
+          "name": "BT-ORBIT",
+          "modes": [
+            {
+              "name": "14 channels",
+              "dmxChannels": 14
+            },
+            {
+              "name": "14+ channels",
+              "dmxChannels": 14
+            },
+            {
+              "name": "27 channels",
+              "dmxChannels": 27
+            }
+          ],
+          "weightKilogram": 9,
+          "powerWatt": 290,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1MUAujmFAmrc5KoO8emt76G0dLW8kyX9c/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -9126,7 +9295,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 21.5,
           "powerWatt": 392,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/3751536/Briteq-Btx-Saturn.html",
@@ -9524,7 +9693,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.8,
           "powerWatt": 0,
           "luminousFluxLumen": 14800,
           "manualUrl": "https://www.cameolight.com/en/detail/index/sArticle/19889",
@@ -9574,7 +9743,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.8,
           "powerWatt": 800,
           "luminousFluxLumen": 22000,
           "manualUrl": "https://www.cameolight.com/en/detail/index/sArticle/29239",
@@ -9641,7 +9810,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.2,
           "powerWatt": 320,
           "luminousFluxLumen": 7500,
           "manualUrl": "https://www.cameolight.com/en/",
@@ -9666,7 +9835,7 @@
               "dmxChannels": 28
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 19.7,
           "powerWatt": 0,
           "luminousFluxLumen": 13000,
           "manualUrl": "https://www.cameolight.com/en/detail/index/sArticle/28489",
@@ -9839,7 +10008,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.4,
           "powerWatt": 0,
           "luminousFluxLumen": 41000,
           "manualUrl": "https://www.cameolight.com/en/detail/index/sArticle/19213",
@@ -9872,7 +10041,7 @@
               "dmxChannels": 43
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.8,
           "powerWatt": 325,
           "luminousFluxLumen": 4035,
           "manualUrl": "https://www.cameolight.com/en/detail/index/sArticle/20664",
@@ -10035,6 +10204,35 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "LED Bar",
+          "name": "Freedom Stick",
+          "modes": [
+            {
+              "name": "3 channel",
+              "dmxChannels": 3
+            },
+            {
+              "name": "48 channel",
+              "dmxChannels": 48
+            },
+            {
+              "name": "50 channel",
+              "dmxChannels": 50
+            },
+            {
+              "name": "8 channel",
+              "dmxChannels": 8
+            }
+          ],
+          "weightKilogram": 1.6,
+          "powerWatt": 35,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1tcf8Xv2N5O-YXySMafiXKFcaUQCHndlB/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Par",
           "name": "EVE P-100 WW",
           "modes": [
@@ -10127,7 +10325,7 @@
           "luminousFluxLumen": 1827,
           "manualUrl": "https://www.chauvetdj.com/wp-content/uploads/2016/01/SlimPAR_Pro_H_USB_UM_Rev2_WO-1.pdf",
           "dmxChartUrl": "https://www.chauvetdj.com/products/slimpar-pro-h-usb/",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1Tjxi8C507Hb1EfuEA2FW2zfe8s0rszPy/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -10219,7 +10417,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.chauvetdj.com/wp-content/uploads/2018/08/Intimidator_Spot_110_UM_Rev2.pdf",
           "dmxChartUrl": "https://www.chauvetdj.com/products/intimidator-spot-110/",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/177_J4OF3iTRyvvsAEq8l3mA5zYR3vbAe/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -10261,7 +10459,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.chauvetdj.com/wp-content/uploads/2018/08/Intimidator_Spot_260_UM_Rev3.pdf",
           "dmxChartUrl": "https://www.chauvetdj.com/products/intimidator-spot-260/",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1qWx4sUt4Qa-4mLien3scaCDWmxP2g7pE/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -10294,6 +10492,35 @@
     {
       "name": "Chauvet Pro",
       "products": [
+        {
+          "type": "Blinder",
+          "name": "STRIKE 4",
+          "modes": [
+            {
+              "name": "1 channel",
+              "dmxChannels": 1
+            },
+            {
+              "name": "3 channel",
+              "dmxChannels": 3
+            },
+            {
+              "name": "4 channel",
+              "dmxChannels": 4
+            },
+            {
+              "name": "9 channel",
+              "dmxChannels": 9
+            }
+          ],
+          "weightKilogram": 8.7,
+          "powerWatt": 301,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1baRgHsTl7C3rPJQ6x7ZcU08wJV_Ej0cx/view",
+          "dmxChartDriveUrl": ""
+        },
         {
           "type": "Blinder",
           "name": "STRIKE Array 4",
@@ -10476,7 +10703,7 @@
               "dmxChannels": 48
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 30.4,
           "powerWatt": 763,
           "luminousFluxLumen": 28000,
           "manualUrl": "https://chauvetprofessional.com/product/maverick-storm-2-profile/",
@@ -10539,7 +10766,7 @@
               "dmxChannels": 21
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 21.7,
           "powerWatt": 0,
           "luminousFluxLumen": 11000,
           "manualUrl": "https://chauvetprofessional.com/product/rogue-r2x-spot/",
@@ -10673,6 +10900,51 @@
         },
         {
           "type": "Strobe",
+          "name": "Color STRIKE M",
+          "modes": [
+            {
+              "name": "11 channel",
+              "dmxChannels": 11
+            },
+            {
+              "name": "13 channel",
+              "dmxChannels": 13
+            },
+            {
+              "name": "24 channel",
+              "dmxChannels": 24
+            },
+            {
+              "name": "30 channel",
+              "dmxChannels": 30
+            },
+            {
+              "name": "47 channel",
+              "dmxChannels": 47
+            },
+            {
+              "name": "74 channel",
+              "dmxChannels": 74
+            },
+            {
+              "name": "8 channel",
+              "dmxChannels": 8
+            },
+            {
+              "name": "97 channel",
+              "dmxChannels": 97
+            }
+          ],
+          "weightKilogram": 12.1,
+          "powerWatt": 720,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1QH2M3tDfKwg0eU5ahD3Q9HukIldrV1B7/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1ZxDqOFxPRtL0Nn2l5HpMKQUpaPvUlWjx/view"
+        },
+        {
+          "type": "Strobe",
           "name": "ColorStrike MV2",
           "modes": [
             {
@@ -10716,7 +10988,7 @@
               "dmxChannels": 97
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.1,
           "powerWatt": 740,
           "luminousFluxLumen": 71620,
           "manualUrl": "",
@@ -10851,7 +11123,7 @@
               "dmxChannels": 33
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.8,
           "powerWatt": 1040,
           "luminousFluxLumen": 9927,
           "manualUrl": "https://chauvetprofessional.com/product/maverick-storm-2-beamwash/",
@@ -10961,7 +11233,7 @@
               "dmxChannels": 56
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 10.3,
           "powerWatt": 344,
           "luminousFluxLumen": 0,
           "manualUrl": "https://chauvetprofessional.com/product/rogue-r2x-wash/",
@@ -11036,7 +11308,7 @@
               "dmxChannels": 119
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.9,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.chauvetprofessional.com/wp-content/uploads/2015/06/NEXT_NXT-1_UM_Rev8_ML4_WO.pdf",
@@ -11057,7 +11329,7 @@
               "dmxChannels": 47
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.1,
           "powerWatt": 595,
           "luminousFluxLumen": 18963,
           "manualUrl": "https://chauvetprofessional.com/product/maverick-force-x-profile/",
@@ -11400,9 +11672,9 @@
           "weightKilogram": 0,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
-          "manualUrl": "https://drive.google.com/file/d/1Tj0_yfhjknOjekufcEjWBQepNbBYJZNI/view",
+          "manualUrl": "https://www.sgssistemas.lv/uploads/resources/166/lv/claypaky-productguide2019-en.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1Tj0_yfhjknOjekufcEjWBQepNbBYJZNI/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -11418,7 +11690,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.6,
           "powerWatt": 0,
           "luminousFluxLumen": 1800,
           "manualUrl": "https://www.claypaky.it/products/axcor-beam-300/",
@@ -11549,7 +11821,7 @@
               "dmxChannels": 31
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 30.4,
           "powerWatt": 400,
           "luminousFluxLumen": 2900,
           "manualUrl": "https://claypaky.it/products/xtylos-aqua",
@@ -11627,7 +11899,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.5,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/tambora-glare/",
@@ -11820,7 +12092,7 @@
               "dmxChannels": 25
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.7,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/en/products/tambora-linear",
@@ -11956,7 +12228,7 @@
               "dmxChannels": 64
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.5,
           "powerWatt": 660,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/tambora-batten/",
@@ -11997,7 +12269,7 @@
               "dmxChannels": 64
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.5,
           "powerWatt": 660,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/tambora-batten/",
@@ -12030,7 +12302,7 @@
               "dmxChannels": 40
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 29.4,
           "powerWatt": 800,
           "luminousFluxLumen": 0,
           "manualUrl": "https://claypaky.it/products/volero-batten-aqua",
@@ -12063,7 +12335,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 29.3,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/volero-twins/",
@@ -12096,7 +12368,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.8,
           "powerWatt": 400,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/volero-wave/",
@@ -12113,12 +12385,12 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.5,
           "powerWatt": 100,
           "luminousFluxLumen": 0,
-          "manualUrl": "https://drive.google.com/file/d/1n0EUrfWYdF_3Mc3FyJnVvpXI7x03Xpmz/view",
+          "manualUrl": "https://goknight.com/content/documentation/ReflectXion_DataSheet_08.2021.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1n0EUrfWYdF_3Mc3FyJnVvpXI7x03Xpmz/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -12147,7 +12419,7 @@
               "dmxChannels": 5
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.8,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://claypaky.it/products/panify-2",
@@ -12168,7 +12440,7 @@
               "dmxChannels": 17
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.7,
           "powerWatt": 326,
           "luminousFluxLumen": 3400,
           "manualUrl": "https://www.claypaky.it/products/actoris-parled/",
@@ -12197,7 +12469,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.3,
           "powerWatt": 420,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/actoris-profile-fc/",
@@ -12319,7 +12591,7 @@
               "dmxChannels": 54
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.9,
           "powerWatt": 680,
           "luminousFluxLumen": 21000,
           "manualUrl": "https://www.claypaky.it/products/arolla-aqua-s-lt/",
@@ -12622,7 +12894,7 @@
               "dmxChannels": 23
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.2,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/axcor-spot-300/",
@@ -12673,7 +12945,7 @@
               "dmxChannels": 19
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 150,
           "luminousFluxLumen": 3500,
           "manualUrl": "https://www.claypaky.it/products/Mini-B-Spot",
@@ -12725,7 +12997,7 @@
           "manualUrl": "https://claypaky.it/en/products/stormy",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1gVT7AEgB0ORKgxOzKGrqRbI9SU1H9yEg/view"
         },
         {
           "type": "Strobe",
@@ -12769,7 +13041,7 @@
               "dmxChannels": 81
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 10.3,
           "powerWatt": 720,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/tambora-stormy/",
@@ -12814,7 +13086,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.6,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/tambora-stormy-linear/",
@@ -12859,13 +13131,71 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 10.4,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/tambora-flash/",
           "dmxChartUrl": "https://www.claypaky.it/products/tambora-glare/",
           "manualDriveUrl": "",
           "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Wash",
+          "name": "A.leda Wash K10",
+          "modes": [
+            {
+              "name": "Extended",
+              "dmxChannels": 77
+            },
+            {
+              "name": "Extended RGBW",
+              "dmxChannels": 96
+            },
+            {
+              "name": "Shapes",
+              "dmxChannels": 31
+            },
+            {
+              "name": "Standard",
+              "dmxChannels": 20
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1w3CsA5m9jaMV7_oXHGth8AkVdrWfpfNl/view"
+        },
+        {
+          "type": "Wash",
+          "name": "A.leda Wash K20",
+          "modes": [
+            {
+              "name": "Extended",
+              "dmxChannels": 131
+            },
+            {
+              "name": "Extended RGBW",
+              "dmxChannels": 168
+            },
+            {
+              "name": "Shapes",
+              "dmxChannels": 31
+            },
+            {
+              "name": "Standard",
+              "dmxChannels": 20
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1w3CsA5m9jaMV7_oXHGth8AkVdrWfpfNl/view"
         },
         {
           "type": "Wash",
@@ -12910,7 +13240,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 19.9,
           "powerWatt": 290,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/en/products/axcor-wash-300",
@@ -12973,7 +13303,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 16.5,
           "powerWatt": 450,
           "luminousFluxLumen": 5500,
           "manualUrl": "https://www.claypaky.it/products/k-eye-k10-hcr/",
@@ -12994,7 +13324,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 22.5,
           "powerWatt": 750,
           "luminousFluxLumen": 11000,
           "manualUrl": "https://www.claypaky.it/products/k-eye-k20-hcr/",
@@ -13077,7 +13407,7 @@
               "dmxChannels": 29
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.5,
           "powerWatt": 375,
           "luminousFluxLumen": 0,
           "manualUrl": "https://claypaky.it/products/mini-b/",
@@ -13102,7 +13432,7 @@
               "dmxChannels": 28
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.7,
           "powerWatt": 375,
           "luminousFluxLumen": 0,
           "manualUrl": "https://claypaky.it/products/Mini-B-Aqua",
@@ -13152,7 +13482,7 @@
               "dmxChannels": 29
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.5,
           "powerWatt": 375,
           "luminousFluxLumen": 0,
           "manualUrl": "https://claypaky.it/products/mini-b/",
@@ -13173,7 +13503,7 @@
               "dmxChannels": 22
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 18.5,
           "powerWatt": 550,
           "luminousFluxLumen": 0,
           "manualUrl": "https://goknight.com/claypaky-c61378-sharpy-wash-330-moving-head-fixture",
@@ -13207,8 +13537,8 @@
           "luminousFluxLumen": 5500,
           "manualUrl": "https://claypaky.it/products/a-leda-b-eye-k10",
           "dmxChartUrl": "https://www.claypaky.it/products/a-leda-b-eye-k10/",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1MTemYC_a_6e61MeziJs-FEyHi6rKy-9S/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1HPPEBOOJOK-nMeXjenw0jUKCqSsH206d/view"
         },
         {
           "type": "Wash FX",
@@ -13236,8 +13566,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/a-leda-b-eye-k20",
           "dmxChartUrl": "https://www.claypaky.it/products/a-leda-b-eye-k20/",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1MTemYC_a_6e61MeziJs-FEyHi6rKy-9S/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1HPPEBOOJOK-nMeXjenw0jUKCqSsH206d/view"
         },
         {
           "type": "Wash FX",
@@ -13252,7 +13582,7 @@
               "dmxChannels": 30
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 18.5,
           "powerWatt": 800,
           "luminousFluxLumen": 15200,
           "manualUrl": "https://www.claypaky.it/products/b-eye-12/",
@@ -13352,7 +13682,7 @@
               "dmxChannels": 76
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.7,
           "powerWatt": 700,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/hy-b-eye-k15/",
@@ -13393,7 +13723,7 @@
               "dmxChannels": 76
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.8,
           "powerWatt": 680,
           "luminousFluxLumen": 13500,
           "manualUrl": "https://claypaky.it/products/hy-b-eye-k15-aqua/",
@@ -13422,7 +13752,7 @@
               "dmxChannels": 148
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.5,
           "powerWatt": 1250,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/hy-b-eye-k25/",
@@ -13451,7 +13781,7 @@
               "dmxChannels": 148
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.5,
           "powerWatt": 1250,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/hy-b-eye-k25/",
@@ -13513,7 +13843,7 @@
               "dmxChannels": 36
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.1,
           "powerWatt": 300,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/mini-b-sparky-aqua/",
@@ -13546,7 +13876,7 @@
               "dmxChannels": 8
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.4,
           "powerWatt": 500,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.claypaky.it/products/volero-cube/",
@@ -13569,6 +13899,47 @@
           "manualUrl": "https://www.clf-lighting.com/product/poseidon-hybrid",
           "dmxChartUrl": "https://www.clf-lighting.com/product/poseidon-hybrid",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "LED Bar",
+          "name": "LEDbar PRO",
+          "modes": [
+            {
+              "name": "11 channel",
+              "dmxChannels": 11
+            },
+            {
+              "name": "12 channel",
+              "dmxChannels": 12
+            },
+            {
+              "name": "18 channel",
+              "dmxChannels": 18
+            },
+            {
+              "name": "4 channel",
+              "dmxChannels": 4
+            },
+            {
+              "name": "40 channel",
+              "dmxChannels": 40
+            },
+            {
+              "name": "47 channel",
+              "dmxChannels": 47
+            },
+            {
+              "name": "6 channel",
+              "dmxChannels": 6
+            }
+          ],
+          "weightKilogram": 10.2,
+          "powerWatt": 237,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1klvyo9UysJ4Dm1muAQpbb_X_rTIwfNsE/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -13644,6 +14015,43 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "Static Wash",
+          "name": "LED Wash RGBW",
+          "modes": [
+            {
+              "name": "11 channels",
+              "dmxChannels": 11
+            },
+            {
+              "name": "3 channels HSV",
+              "dmxChannels": 3
+            },
+            {
+              "name": "3 channels RGB",
+              "dmxChannels": 3
+            },
+            {
+              "name": "4 channels RGBW",
+              "dmxChannels": 4
+            },
+            {
+              "name": "5 channels",
+              "dmxChannels": 5
+            },
+            {
+              "name": "6 channels",
+              "dmxChannels": 6
+            }
+          ],
+          "weightKilogram": 3.5,
+          "powerWatt": 65,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1yKB6MFx95OZhMdGaY0qndZswkro34EzF/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Strobe",
           "name": "Turbine",
           "modes": [],
@@ -13664,7 +14072,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.clf-lighting.com/product/ares",
           "dmxChartUrl": "https://www.clf-lighting.com/product/ares",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1sxNRJUMBJUM6vctGDn4D200r5p1uMEPM/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -13725,7 +14133,7 @@
               "dmxChannels": 55
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.7,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.clf-lighting.com",
@@ -13838,7 +14246,7 @@
           "type": "Wash LED",
           "name": "Mini LEDko",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 2.5,
           "powerWatt": 40,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.coemar.com/mini-ledko",
@@ -14865,7 +15273,7 @@
               "dmxChannels": 64
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 19.5,
           "powerWatt": 300,
           "luminousFluxLumen": 9600,
           "manualUrl": "https://dts-lighting.it/product/entertainment/katana/",
@@ -15054,7 +15462,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 24.3,
           "powerWatt": 600,
           "luminousFluxLumen": 24000,
           "manualUrl": "https://dts-lighting.it/product/entertainment/core/",
@@ -15263,7 +15671,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.5,
           "powerWatt": 300,
           "luminousFluxLumen": 6600,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -15296,7 +15704,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 26.5,
           "powerWatt": 450,
           "luminousFluxLumen": 10800,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -15362,7 +15770,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 400,
           "luminousFluxLumen": 8800,
           "manualUrl": "https://dts-lighting.it/product/entertainment/alchemy-pro/",
@@ -15467,7 +15875,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.2,
           "powerWatt": 100,
           "luminousFluxLumen": 6923,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -15513,7 +15921,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.5,
           "powerWatt": 120,
           "luminousFluxLumen": 2720,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -15559,7 +15967,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.4,
           "powerWatt": 200,
           "luminousFluxLumen": 4975,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -16211,7 +16619,7 @@
           "type": "Par",
           "name": "DOCTUS 12",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 4.4,
           "powerWatt": 0,
           "luminousFluxLumen": 4660,
           "manualUrl": "https://dts-lighting.it/products/outdoor-leds/doctus/",
@@ -16232,7 +16640,7 @@
               "dmxChannels": 2
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.4,
           "powerWatt": 0,
           "luminousFluxLumen": 7550,
           "manualUrl": "https://dts-lighting.it/products/outdoor-leds/doctus/",
@@ -16244,7 +16652,7 @@
           "type": "Par",
           "name": "DOCTUS 3",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 1.7,
           "powerWatt": 0,
           "luminousFluxLumen": 1300,
           "manualUrl": "https://dts-lighting.it/products/outdoor-leds/doctus/",
@@ -16265,7 +16673,7 @@
               "dmxChannels": 2
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 1.7,
           "powerWatt": 0,
           "luminousFluxLumen": 2200,
           "manualUrl": "https://dts-lighting.it/products/outdoor-leds/doctus/",
@@ -16298,7 +16706,7 @@
           "type": "Par",
           "name": "DOCTUS 6",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 2.5,
           "powerWatt": 0,
           "luminousFluxLumen": 2400,
           "manualUrl": "https://dts-lighting.it/products/outdoor-leds/doctus/",
@@ -16319,7 +16727,7 @@
               "dmxChannels": 2
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 2.5,
           "powerWatt": 0,
           "luminousFluxLumen": 3600,
           "manualUrl": "https://dts-lighting.it/products/outdoor-leds/doctus/",
@@ -16361,7 +16769,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.4,
           "powerWatt": 0,
           "luminousFluxLumen": 4660,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -16382,7 +16790,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 1.7,
           "powerWatt": 0,
           "luminousFluxLumen": 1300,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -16403,7 +16811,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 2.5,
           "powerWatt": 0,
           "luminousFluxLumen": 2400,
           "manualUrl": "https://www.manualslib.com/products/Dts-Doctus-D-6-12534567.html",
@@ -16445,7 +16853,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.3,
           "powerWatt": 120,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/3112327/Dts-Profilo-Led-80.html",
@@ -16466,7 +16874,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 16.8,
           "powerWatt": 200,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/3112327/Dts-Profilo-Led-80.html",
@@ -16491,7 +16899,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 16.9,
           "powerWatt": 200,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/3112327/Dts-Profilo-Led-80.html",
@@ -16512,7 +16920,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 16.9,
           "powerWatt": 200,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/3112327/Dts-Profilo-Led-80.html",
@@ -16533,7 +16941,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.3,
           "powerWatt": 100,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/3112327/Dts-Profilo-Led-80.html",
@@ -16558,7 +16966,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.3,
           "powerWatt": 100,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/3112327/Dts-Profilo-Led-80.html",
@@ -16658,7 +17066,7 @@
               "dmxChannels": 5
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.8,
           "powerWatt": 190,
           "luminousFluxLumen": 4100,
           "manualUrl": "https://dts-lighting.it/products/conventional-projectors-leds/tenore-soprano-en/soprano-3-hdw/",
@@ -16691,7 +17099,7 @@
               "dmxChannels": 5
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.8,
           "powerWatt": 190,
           "luminousFluxLumen": 4100,
           "manualUrl": "https://dts-lighting.it/products/conventional-projectors-leds/tenore-soprano-en/soprano-3-hqs/",
@@ -16716,7 +17124,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.6,
           "powerWatt": 190,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -16795,7 +17203,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.7,
           "powerWatt": 260,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/brand/dts/",
@@ -16989,7 +17397,7 @@
               "dmxChannels": 34
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 21.5,
           "powerWatt": 210,
           "luminousFluxLumen": 0,
           "manualUrl": "https://dts-lighting.it/product/entertainment/v-snap-cs/",
@@ -17452,7 +17860,7 @@
               "dmxChannels": 140
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.3,
           "powerWatt": 1690,
           "luminousFluxLumen": 25355,
           "manualUrl": "https://www.elationlighting.eu/rebel-line-16",
@@ -17522,7 +17930,7 @@
               "dmxChannels": 9
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.7,
           "powerWatt": 680,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/dtw-blinder-700-ip",
@@ -17607,7 +18015,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.2,
           "powerWatt": 650,
           "luminousFluxLumen": 30750,
           "manualUrl": "https://www.elationlighting.com/products/sol-ii-blinder",
@@ -17640,7 +18048,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.7,
           "powerWatt": 430,
           "luminousFluxLumen": 14000,
           "manualUrl": "https://www.elationlighting.com/products/kl-fresnel-8",
@@ -17677,7 +18085,7 @@
               "dmxChannels": 12
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 10.5,
           "powerWatt": 514,
           "luminousFluxLumen": 18000,
           "manualUrl": "https://www.elationlighting.com/products/kl-fresnel-8-fc",
@@ -17726,7 +18134,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.4,
           "powerWatt": 268,
           "luminousFluxLumen": 7400,
           "manualUrl": "https://www.elationlighting.com/products/kl-fresnel-6-ip",
@@ -17775,7 +18183,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.7,
           "powerWatt": 551,
           "luminousFluxLumen": 16028,
           "manualUrl": "https://www.elationlighting.com/products/kl-fresnel-8-ip",
@@ -17800,7 +18208,7 @@
               "dmxChannels": 78
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 21.3,
           "powerWatt": 739,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/chorus-line-16",
@@ -17874,7 +18282,7 @@
               "dmxChannels": 106
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.9,
           "powerWatt": 700,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/proteus-rayzor-blade-s",
@@ -17940,7 +18348,7 @@
               "dmxChannels": 79
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.3,
           "powerWatt": 145,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/sixbar-1000",
@@ -17985,7 +18393,7 @@
               "dmxChannels": 79
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.6,
           "powerWatt": 145,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/sixbar-1000-ip",
@@ -17997,7 +18405,7 @@
           "type": "LED batten/wash IP65 (1 pied)",
           "name": "KL BATTEN 12",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 6.7,
           "powerWatt": 200,
           "luminousFluxLumen": 10300,
           "manualUrl": "https://hollywooddj.com/products/elation-professional-kl-batten-12-rgbma-led-batten",
@@ -18009,7 +18417,7 @@
           "type": "LED batten/wash IP65 (4 pieds)",
           "name": "KL BATTEN 48",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 19.6,
           "powerWatt": 800,
           "luminousFluxLumen": 39475,
           "manualUrl": "https://www.elationlighting.com/products/kl-batten-48",
@@ -18021,7 +18429,7 @@
           "type": "LED batten/wash IP65 (6 pieds)",
           "name": "KL BATTEN 72",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 27.4,
           "powerWatt": 1200,
           "luminousFluxLumen": 61275,
           "manualUrl": "https://www.elationlighting.eu/kl-batten-72",
@@ -18095,7 +18503,7 @@
               "dmxChannels": 28
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.4,
           "powerWatt": 470,
           "luminousFluxLumen": 12000,
           "manualUrl": "https://www.elationlighting.com/products/artiste-davinci",
@@ -18129,7 +18537,7 @@
               "dmxChannels": 36
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.6,
           "powerWatt": 1000,
           "luminousFluxLumen": 23000,
           "manualUrl": "https://www.elationlighting.com/artiste-picasso",
@@ -18167,7 +18575,7 @@
               "dmxChannels": 22
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.5,
           "powerWatt": 600,
           "luminousFluxLumen": 16000,
           "manualUrl": "https://www.elationlighting.com/products/artiste-van-gogh",
@@ -18192,7 +18600,7 @@
               "dmxChannels": 22
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.7,
           "powerWatt": 154,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/dartz-360",
@@ -18311,7 +18719,7 @@
               "dmxChannels": 21
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 18.5,
           "powerWatt": 609,
           "luminousFluxLumen": 17000,
           "manualUrl": "https://www.elationlighting.com/products/fuze-wash-500",
@@ -18399,7 +18807,7 @@
               "dmxChannels": 41
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.5,
           "powerWatt": 0,
           "luminousFluxLumen": 20500,
           "manualUrl": "https://aboveavl.com/products/paragon-s",
@@ -18438,7 +18846,7 @@
           "luminousFluxLumen": 20000,
           "manualUrl": "https://www.elationlighting.com/proteus-excalibur",
           "dmxChartUrl": "https://www.elationlighting.com/proteus-excalibur",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1PTsZg1PJKClxDeMr0A8bRLnnOx9RsBfr/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -18504,7 +18912,7 @@
               "dmxChannels": 25
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 18.6,
           "powerWatt": 700,
           "luminousFluxLumen": 8000,
           "manualUrl": "https://www.elationlighting.com/proteus-rayzor-760",
@@ -18546,7 +18954,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 22.2,
           "powerWatt": 480,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/smarty-hybrid",
@@ -18567,7 +18975,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 27.2,
           "powerWatt": 700,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/smarty-max",
@@ -18579,7 +18987,7 @@
           "type": "Moving head beam",
           "name": "REBEL DARTZ",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 15.9,
           "powerWatt": 240,
           "luminousFluxLumen": 1785,
           "manualUrl": "https://www.elationlighting.com/products/rebel-dartz",
@@ -18645,7 +19053,7 @@
               "dmxChannels": 8
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.1,
           "powerWatt": 220,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/sixpar-300",
@@ -18716,7 +19124,7 @@
               "dmxChannels": 38
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 22.7,
           "powerWatt": 0,
           "luminousFluxLumen": 15000,
           "manualUrl": "https://www.elationlighting.com/products/fuze-pfx",
@@ -18766,7 +19174,7 @@
               "dmxChannels": 26
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.3,
           "powerWatt": 590,
           "luminousFluxLumen": 13000,
           "manualUrl": "https://www.elationlighting.com/products/fuze-profile-cw",
@@ -18811,7 +19219,7 @@
               "dmxChannels": 10
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.9,
           "powerWatt": 358,
           "luminousFluxLumen": 10600,
           "manualUrl": "https://www.elationlighting.com/products/kl-profile-fc",
@@ -18889,7 +19297,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.5,
           "powerWatt": 390,
           "luminousFluxLumen": 9600,
           "manualUrl": "https://www.elationlighting.com/products/paladin-brick",
@@ -19028,7 +19436,7 @@
               "dmxChannels": 21
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.9,
           "powerWatt": 990,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/paladin",
@@ -19057,7 +19465,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.3,
           "powerWatt": 0,
           "luminousFluxLumen": 80000,
           "manualUrl": "https://www.elationlighting.com/products/protron-3k",
@@ -19078,7 +19486,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.1,
           "powerWatt": 800,
           "luminousFluxLumen": 40000,
           "manualUrl": "https://www.elationlighting.com/protron-3k-color",
@@ -19159,7 +19567,7 @@
               "dmxChannels": 5
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.7,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.elationlighting.com/products/protron-eclypse",
@@ -19214,7 +19622,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.7,
           "powerWatt": 130,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/ColorSource-Cyc",
@@ -19259,7 +19667,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.4,
           "powerWatt": 130,
           "luminousFluxLumen": 4500,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/ColorSource-Linear",
@@ -19276,7 +19684,7 @@
               "dmxChannels": 18
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.8,
           "powerWatt": 260,
           "luminousFluxLumen": 9000,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/ColorSource-Linear",
@@ -19293,7 +19701,7 @@
               "dmxChannels": 7
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 1.6,
           "powerWatt": 100,
           "luminousFluxLumen": 4600,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/Source-4WRD-Color",
@@ -19310,7 +19718,7 @@
               "dmxChannels": 22
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.6,
           "powerWatt": 290,
           "luminousFluxLumen": 6000,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/Releve",
@@ -19331,7 +19739,7 @@
               "dmxChannels": 104
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 475,
           "luminousFluxLumen": 20569,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/fos4",
@@ -19348,7 +19756,7 @@
               "dmxChannels": 57
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.1,
           "powerWatt": 684,
           "luminousFluxLumen": 31000,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/Halcyon",
@@ -19404,6 +19812,18 @@
         },
         {
           "type": "Profile",
+          "name": "Source Four LED Profile",
+          "modes": [],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/18QYJvkWVEIn071huoPemUO8fTJPrk2Ne/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Profile",
           "name": "Source Four LED Series 2",
           "modes": [
             {
@@ -19415,7 +19835,7 @@
               "dmxChannels": 1
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.3,
           "powerWatt": 250,
           "luminousFluxLumen": 8500,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/Source-Four-LED-Series-2",
@@ -19436,7 +19856,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.3,
           "powerWatt": 315,
           "luminousFluxLumen": 13000,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/Source-Four-LED-Series-3",
@@ -19453,7 +19873,7 @@
               "dmxChannels": 39
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 21.3,
           "powerWatt": 535,
           "luminousFluxLumen": 15400,
           "manualUrl": "https://www.etcconnect.com/Products/Automated-Fixtures/Hyperstar/",
@@ -19486,7 +19906,7 @@
               "dmxChannels": 13
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.7,
           "powerWatt": 160,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/Desire",
@@ -19507,7 +19927,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 3.8,
           "powerWatt": 120,
           "luminousFluxLumen": 3500,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/ColorSource-Par",
@@ -19524,7 +19944,7 @@
               "dmxChannels": 9
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.7,
           "powerWatt": 185,
           "luminousFluxLumen": 6500,
           "manualUrl": "https://www.etcconnect.com/Products/Lighting-Fixtures/ColorSource",
@@ -19607,6 +20027,31 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "Moving Head",
+          "name": "LED TMH-51",
+          "modes": [
+            {
+              "name": "16 channel",
+              "dmxChannels": 16
+            },
+            {
+              "name": "21 channel",
+              "dmxChannels": 21
+            },
+            {
+              "name": "23 channel",
+              "dmxChannels": 23
+            }
+          ],
+          "weightKilogram": 3,
+          "powerWatt": 70,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/12uHh8RsE0NgMwqvPEzsc5On7MYEcuBMs/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Par",
           "name": "LED Par 56 COB",
           "modes": [],
@@ -19665,7 +20110,7 @@
           "type": "Bar",
           "name": "MaxBAR 180",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 4.2,
           "powerWatt": 180,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/2404107/Evolite-Maxbar-180.html",
@@ -19791,7 +20236,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.5,
           "powerWatt": 150,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/1253651/Evolite-Moving-Beam-1r.html",
@@ -20163,7 +20608,7 @@
               "dmxChannels": 25
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 3.2,
           "powerWatt": 100,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/1507916/Evolite-M2000.html",
@@ -20184,7 +20629,7 @@
               "dmxChannels": 25
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 3.2,
           "powerWatt": 100,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/2398784/Evolite-M3000.html",
@@ -20291,7 +20736,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.6,
           "powerWatt": 175,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.manualslib.com/manual/1634751/Evolite-Evo-Spot-120.html",
@@ -20531,6 +20976,32 @@
       ]
     },
     {
+      "name": "Explo",
+      "products": [
+        {
+          "type": "Flame",
+          "name": "X2 Wave Flamer",
+          "modes": [
+            {
+              "name": "Easy DMX",
+              "dmxChannels": 2
+            },
+            {
+              "name": "Standard",
+              "dmxChannels": 5
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/11npMy7LYjFXCHnTW2XWGBGz49HX3SwxM/view",
+          "dmxChartDriveUrl": ""
+        }
+      ]
+    },
+    {
       "name": "Fine Art",
       "products": [
         {
@@ -20546,6 +21017,18 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "n/a",
+          "name": "1400ZL Performance",
+          "modes": [],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1TxKhEWsAoWB9JaGMSpBzFa3lBd4xU8bd/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Par",
           "name": "FA-PAR 324",
           "modes": [],
@@ -20555,6 +21038,31 @@
           "manualUrl": "https://www.fineart-lighting.com/",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Wash",
+          "name": "1537 Pixie",
+          "modes": [
+            {
+              "name": "132 channel",
+              "dmxChannels": 132
+            },
+            {
+              "name": "169 channel",
+              "dmxChannels": 169
+            },
+            {
+              "name": "21 channel",
+              "dmxChannels": 21
+            }
+          ],
+          "weightKilogram": 22.5,
+          "powerWatt": 710,
+          "luminousFluxLumen": 9000,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1RjkjL4kUjlilbM38cCvRw89dGq62Yhz1/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -20780,7 +21288,7 @@
           "type": "Beam",
           "name": "TITAN Beam",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 13.2,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-titan-beam-p-472.html",
@@ -20792,7 +21300,7 @@
           "type": "Blinder",
           "name": "Blinder Innovative",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 14.7,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-blinder-innovative-p-67.html",
@@ -20816,7 +21324,7 @@
           "type": "Blinder",
           "name": "Epic Blinder",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 8.8,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-epic-blinder-p-3133.html",
@@ -20971,13 +21479,58 @@
         {
           "type": "Flood",
           "name": "F-7",
-          "modes": [],
-          "weightKilogram": 0,
-          "powerWatt": 0,
-          "luminousFluxLumen": 0,
+          "modes": [
+            {
+              "name": "1 channel",
+              "dmxChannels": 1
+            },
+            {
+              "name": "10 channels (D)",
+              "dmxChannels": 10
+            },
+            {
+              "name": "10 channels (F)",
+              "dmxChannels": 10
+            },
+            {
+              "name": "14 channels",
+              "dmxChannels": 14
+            },
+            {
+              "name": "15 channels",
+              "dmxChannels": 15
+            },
+            {
+              "name": "2 channels",
+              "dmxChannels": 2
+            },
+            {
+              "name": "3 channels",
+              "dmxChannels": 3
+            },
+            {
+              "name": "4 channels",
+              "dmxChannels": 4
+            },
+            {
+              "name": "6 channels",
+              "dmxChannels": 6
+            },
+            {
+              "name": "8 channels",
+              "dmxChannels": 8
+            },
+            {
+              "name": "9 channels",
+              "dmxChannels": 9
+            }
+          ],
+          "weightKilogram": 14.7,
+          "powerWatt": 500,
+          "luminousFluxLumen": 15000,
           "manualUrl": "https://www.fos-lighting.eu/fos-p-482.html",
           "dmxChartUrl": "https://www.fos-lighting.eu/fos-p-482.html",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1NIbsEe5qWvUfZgLX6M9FaIfw37Rvw-WM/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -20990,6 +21543,63 @@
           "manualUrl": "https://www.fos-lighting.eu/fos-f3-pro-p-2935.html",
           "dmxChartUrl": "https://www.fos-lighting.eu/fos-f3-pro-p-2935.html",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Flood",
+          "name": "F5 Pro",
+          "modes": [
+            {
+              "name": "1 channel",
+              "dmxChannels": 1
+            },
+            {
+              "name": "10 channels (D)",
+              "dmxChannels": 10
+            },
+            {
+              "name": "10 channels (F)",
+              "dmxChannels": 10
+            },
+            {
+              "name": "14 channels",
+              "dmxChannels": 14
+            },
+            {
+              "name": "15 channels",
+              "dmxChannels": 15
+            },
+            {
+              "name": "2 channels",
+              "dmxChannels": 2
+            },
+            {
+              "name": "3 channels",
+              "dmxChannels": 3
+            },
+            {
+              "name": "4 channels",
+              "dmxChannels": 4
+            },
+            {
+              "name": "6 channels",
+              "dmxChannels": 6
+            },
+            {
+              "name": "8 channels",
+              "dmxChannels": 8
+            },
+            {
+              "name": "9 channels",
+              "dmxChannels": 9
+            }
+          ],
+          "weightKilogram": 9.9,
+          "powerWatt": 300,
+          "luminousFluxLumen": 12000,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1VI2l_U0eC8oRjGX7NBNC8LyPvBvRopQ8/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -21174,6 +21784,31 @@
         },
         {
           "type": "Hybrid",
+          "name": "Scorpio BSW",
+          "modes": [
+            {
+              "name": "15 channels - Vector",
+              "dmxChannels": 15
+            },
+            {
+              "name": "17 channels - Standard",
+              "dmxChannels": 17
+            },
+            {
+              "name": "19 channels",
+              "dmxChannels": 19
+            }
+          ],
+          "weightKilogram": 13.3,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1yDvZxDW8tPo19yDZDh05rv0SiK93K03k/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Hybrid",
           "name": "Scorpio BSW Pro",
           "modes": [],
           "weightKilogram": 0,
@@ -21320,7 +21955,7 @@
           "type": "LED Bar",
           "name": "Arena Zoom 20x40 IP65",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 15.5,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-arena-zoom-20x40-ip65-p-2432.html",
@@ -21356,7 +21991,7 @@
           "type": "LED Bar",
           "name": "Linea ZOOM",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 18.3,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-linea-zoom-p-666.html",
@@ -21434,6 +22069,39 @@
           "manualUrl": "https://www.fos-lighting.eu/fos-pixel-strip-ip65-p-2922.html",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "LED Bar",
+          "name": "Pixel Tube",
+          "modes": [],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1Mo6VIJlxMPQWbZ-CrOJI0l2DKlt4_Rvo/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Moving Head",
+          "name": "Pico Pro",
+          "modes": [
+            {
+              "name": "15 channels",
+              "dmxChannels": 15
+            },
+            {
+              "name": "17 channels",
+              "dmxChannels": 17
+            }
+          ],
+          "weightKilogram": 4.5,
+          "powerWatt": 150,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1oaF7Thy-9hzYJU1nM4wFcgrnvCwX5Fru/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -21902,7 +22570,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-profile-2550-pro-p-2964.html",
           "dmxChartUrl": "https://www.fos-lighting.eu/fos-profile-2550-pro-p-2964.html",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1zfKYYcrDpCSn3u96QpCCWeWLYmws-7om/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -22029,7 +22697,7 @@
           "type": "Spot",
           "name": "Spot 150 Pro",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 6.6,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-spot-150-pro-p-1334.html",
@@ -22280,7 +22948,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.5,
           "powerWatt": 430,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fos-lighting.eu/fos-odeum-wash-p-2731.html",
@@ -22415,7 +23083,7 @@
               "dmxChannels": 15
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.5,
           "powerWatt": 185,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/fusion-exo-beam-10-en",
@@ -22444,7 +23112,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.5,
           "powerWatt": 700,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/static-lights/matrix-eye-2-en",
@@ -22473,7 +23141,7 @@
               "dmxChannels": 12
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.5,
           "powerWatt": 1400,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/static-lights/matrix-eye-4-en",
@@ -22569,7 +23237,7 @@
               "dmxChannels": 61
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.5,
           "powerWatt": 179,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/discontinued/fusion-stick-fs10-en",
@@ -22702,8 +23370,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/files/products/impression-x4-bar-20-product-data/impression_X4_Bar_20_User_Manual_EN.pdf",
           "dmxChartUrl": "https://glp.de/files/products/impression-x4-bar-20-product-data/impression_X4_Bar_20_DMX_Channel_Index_EN.pdf",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1dYm5K9MHGR1N58gYX_pd2JUbN_Uw42Ks/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1TtQZUYBbo9meeZwuST9I7qITxgphOQWz/view"
         },
         {
           "type": "Linear moving head wash",
@@ -22734,7 +23402,7 @@
               "dmxChannels": 81
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.2,
           "powerWatt": 750,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-x5-bar-1000-en",
@@ -22838,7 +23506,7 @@
               "dmxChannels": 35
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.5,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-s350-en",
@@ -22855,7 +23523,7 @@
               "dmxChannels": 35
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 26.9,
           "powerWatt": 750,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-s500-profile-en",
@@ -22872,7 +23540,7 @@
               "dmxChannels": 23
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.9,
           "powerWatt": 295,
           "luminousFluxLumen": 8300,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/fusion-exo-spot-30-en",
@@ -22930,7 +23598,7 @@
               "dmxChannels": 2
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.7,
           "powerWatt": 222,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/discontinued/fusion-par-fp7-en",
@@ -22967,7 +23635,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.9,
           "powerWatt": 135,
           "luminousFluxLumen": 2600,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/static-lights/fusion-x-par-12z-en",
@@ -23004,7 +23672,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.8,
           "powerWatt": 200,
           "luminousFluxLumen": 4790,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/static-lights/fusion-x-par-18z-en",
@@ -23033,7 +23701,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.5,
           "powerWatt": 85,
           "luminousFluxLumen": 1600,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/static-lights/fusion-x-par-8z-en",
@@ -23108,7 +23776,7 @@
               "dmxChannels": 84
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 2.5,
           "powerWatt": 40,
           "luminousFluxLumen": 430,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/static-lights/x5-atom-en",
@@ -23302,8 +23970,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/files/products/jdc1-product-data/JDC1_User_Manual_EN.pdf",
           "dmxChartUrl": "https://glp.de/files/products/jdc1-product-data/JDC1_DMX_Channel_Index_EN.pdf",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1AhgRwoe8-7HWCgn9sjMz6zVIxxhiZ6KS/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1L3PqN98z0Tioqwmh3Sw6Cld9X8av4Oh-/view"
         },
         {
           "type": "Strobe wash light",
@@ -23330,7 +23998,7 @@
               "dmxChannels": 68
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.5,
           "powerWatt": 1500,
           "luminousFluxLumen": 70000,
           "manualUrl": "https://glp.de/files/products/jdc2-ip-product-data/GLP_JDC2_IP_User_Manual_EN_Rev20241001-04.pdf",
@@ -23412,7 +24080,7 @@
               "dmxChannels": 202
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.3,
           "powerWatt": 750,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/static-lights/knv-cube-en",
@@ -23453,7 +24121,7 @@
               "dmxChannels": 84
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.3,
           "powerWatt": 800,
           "luminousFluxLumen": 10800,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/creos-en",
@@ -23482,7 +24150,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 19.7,
           "powerWatt": 230,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/fusion-exo-wash-30-en",
@@ -23499,7 +24167,7 @@
               "dmxChannels": 26
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 29.5,
           "powerWatt": 1750,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/en/products/moving-lights-discharge/highlander-wash",
@@ -23520,7 +24188,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.5,
           "powerWatt": 350,
           "luminousFluxLumen": 0,
           "manualUrl": "https://richardmartinlighting.co.uk/glp-impression-chrome/",
@@ -23591,7 +24259,7 @@
               "dmxChannels": 427
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.2,
           "powerWatt": 200,
           "luminousFluxLumen": 3220,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-fr2-en",
@@ -23608,7 +24276,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.5,
           "powerWatt": 0,
           "luminousFluxLumen": 8900,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-s350-wash-en",
@@ -23625,7 +24293,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 26.6,
           "powerWatt": 750,
           "luminousFluxLumen": 13100,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-s500-wash-en",
@@ -23671,7 +24339,7 @@
               "dmxChannels": 18
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 3.1,
           "powerWatt": 85,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/files/products/impression-x1-product-data/Impression_X1_DMX_v1.1_EN.pdf",
@@ -23725,7 +24393,7 @@
               "dmxChannels": 169
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.6,
           "powerWatt": 900,
           "luminousFluxLumen": 0,
           "manualUrl": "https://glp.de/files/products/impression-x4-l-product-data/impression_X4_L_User_Manual_EN.pdf",
@@ -23808,7 +24476,7 @@
               "dmxChannels": 89
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.3,
           "powerWatt": 710,
           "luminousFluxLumen": 12500,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-x5-en",
@@ -23845,7 +24513,7 @@
               "dmxChannels": 39
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.5,
           "powerWatt": 350,
           "luminousFluxLumen": 3980,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-x5-compact-en",
@@ -23919,7 +24587,7 @@
               "dmxChannels": 159
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 29.7,
           "powerWatt": 1500,
           "luminousFluxLumen": 21000,
           "manualUrl": "https://glp.de/en/products/entertainment-lighting/moving-lights/impression-x5-ip-maxx-en",
@@ -24174,7 +24842,7 @@
           "type": "Floodlight",
           "name": "Onyx XQ RGBW",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 17.7,
           "powerWatt": 286,
           "luminousFluxLumen": 13781,
           "manualUrl": "https://www.griven.com/catalog/onyx",
@@ -24232,7 +24900,7 @@
           "type": "Linear",
           "name": "Parade L2 RGBW",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 2.8,
           "powerWatt": 38,
           "luminousFluxLumen": 2087,
           "manualUrl": "https://www.griven.com/catalog/parade-l2",
@@ -24278,7 +24946,7 @@
           "name": "Graph-i-Cell RGBW",
           "modes": [],
           "weightKilogram": 0.6,
-          "powerWatt": 0,
+          "powerWatt": 15.3,
           "luminousFluxLumen": 726,
           "manualUrl": "https://www.griven.com/catalog/graph-i-cell",
           "dmxChartUrl": "https://www.griven.com/DMX/graph-i-cell",
@@ -24783,7 +25451,19 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.hazebaseamerica.com/base_low_pro.php",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/19Cc3sy9kdGwLTc6-Yn02Ef1-ffF0pZLe/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Smoke",
+          "name": "Base HighPower",
+          "modes": [],
+          "weightKilogram": 20,
+          "powerWatt": 2600,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1zJSrG_73hmHFj_osW91kLFRS6T3BYgt7/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -24888,7 +25568,7 @@
               "dmxChannels": 53
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 22.7,
           "powerWatt": 500,
           "luminousFluxLumen": 6000,
           "manualUrl": "https://www.etcconnect.com/Products/TurboRay",
@@ -25027,7 +25707,7 @@
               "dmxChannels": 49
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 31.3,
           "powerWatt": 900,
           "luminousFluxLumen": 20000,
           "manualUrl": "https://www.etcconnect.com/Products/SolaFrame/1000",
@@ -25145,7 +25825,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.5,
           "powerWatt": 1000,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.etcconnect.com/af1000",
@@ -25162,7 +25842,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 26.7,
           "powerWatt": 750,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.etcconnect.com/Products/Legacy/Studio-Color",
@@ -25191,7 +25871,7 @@
               "dmxChannels": 97
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.8,
           "powerWatt": 1000,
           "luminousFluxLumen": 14500,
           "manualUrl": "https://www.etcconnect.com/Products/SolaPix/19",
@@ -25212,7 +25892,7 @@
               "dmxChannels": 21
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.6,
           "powerWatt": 1891,
           "luminousFluxLumen": 29000,
           "manualUrl": "https://www.etcconnect.com/Products/SolaPix/37",
@@ -25233,7 +25913,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.1,
           "powerWatt": 410,
           "luminousFluxLumen": 5500,
           "manualUrl": "https://www.etcconnect.com/Products/SolaPix/7",
@@ -25260,7 +25940,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.fullcompass.com/common/files/30802-HighEndSystemsSolaFrameTheatreUserManual.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1niqwyMxZfLbGgJQWm_goxGKVC4sWEp6A/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -25421,7 +26101,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 1.2,
           "powerWatt": 5000,
           "luminousFluxLumen": 0,
           "manualUrl": "https://hungaroflash.com/termekek/eurodmx-pro-5000w/",
@@ -25471,7 +26151,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.6,
           "powerWatt": 15000,
           "luminousFluxLumen": 450000,
           "manualUrl": "https://hungaroflash.com/termekek/rainproof-quasar-pro-15000w/",
@@ -25583,6 +26263,28 @@
           "manualUrl": "https://www.iguzzini.com/palco/",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        }
+      ]
+    },
+    {
+      "name": "Innled",
+      "products": [
+        {
+          "type": "Battery uplight",
+          "name": "T4 & T4X",
+          "modes": [
+            {
+              "name": "5 channels",
+              "dmxChannels": 5
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1fClyziGV10vPyn2qmg6qqEvMhNmYCZf0/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -26130,7 +26832,7 @@
           "type": "Moving Head",
           "name": "L3",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 350,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.jb-lighting.de/archive",
@@ -26298,7 +27000,7 @@
           "type": "Spot LED",
           "name": "JBLED A4",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 150,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.jb-lighting.de/archive",
@@ -26351,7 +27053,7 @@
               "dmxChannels": 96
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.5,
           "powerWatt": 750,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.jb-lighting.de/Sparx12",
@@ -26399,7 +27101,7 @@
           "type": "Wash LED",
           "name": "JBLED A12",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 15.5,
           "powerWatt": 850,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.jb-lighting.de/archive",
@@ -26559,7 +27261,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://kinoflo.com/wp-content/uploads/2022/08/Celeb-201-DMX.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1mgY1IbnxkNI8lbGWiREvB9hvhqv5cJyR/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -26719,6 +27421,47 @@
           "manualUrl": "https://kinoflo.com/freestyle-31/",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        }
+      ]
+    },
+    {
+      "name": "Kolo",
+      "products": [
+        {
+          "type": "Laser",
+          "name": "30W RGB",
+          "modes": [],
+          "weightKilogram": 30,
+          "powerWatt": 780,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1VgRnfnRd3hqUGUkHb5Ge_PWnW2xeRoFl/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Laser",
+          "name": "iCube 40W RGB",
+          "modes": [],
+          "weightKilogram": 30,
+          "powerWatt": 900,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1HyfHH1gAvEnw5fEENQB2l1H3klI4_o8O/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Laser",
+          "name": "iCube 60W RGB",
+          "modes": [],
+          "weightKilogram": 118,
+          "powerWatt": 2200,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1jzThD7XICpWZ8o7rOTPrzYWYstDWljNj/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -26915,6 +27658,74 @@
           "manualUrl": "https://lemaitreltd.com/products/smoke-fog-haze/smoke-fog-haze-machines/g300/",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        }
+      ]
+    },
+    {
+      "name": "Lightfull",
+      "products": [
+        {
+          "type": "Laser",
+          "name": "Y15",
+          "modes": [
+            {
+              "name": "33 channel",
+              "dmxChannels": 33
+            },
+            {
+              "name": "6 channel",
+              "dmxChannels": 6
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 150,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/13mOlUvAFGjivR3Vm-hCt2C0Rqz_lqNQX/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Laser",
+          "name": "Y2",
+          "modes": [
+            {
+              "name": "27 channels",
+              "dmxChannels": 27
+            }
+          ],
+          "weightKilogram": 13,
+          "powerWatt": 550,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1iYR1gYn7W38j1unjgV0H3OaUnuDZwr-K/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Laser",
+          "name": "Y8",
+          "modes": [
+            {
+              "name": "14 channel",
+              "dmxChannels": 14
+            },
+            {
+              "name": "35 channel",
+              "dmxChannels": 35
+            },
+            {
+              "name": "42 channel",
+              "dmxChannels": 42
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 250,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/11YwhekJtY9QwdjldKd13ZetYDNxW3GjP/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -27634,6 +28445,35 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "Beam",
+          "name": "B Narrow",
+          "modes": [
+            {
+              "name": "10 channel",
+              "dmxChannels": 10
+            },
+            {
+              "name": "12 channel",
+              "dmxChannels": 12
+            },
+            {
+              "name": "14 channel",
+              "dmxChannels": 14
+            },
+            {
+              "name": "16 channel",
+              "dmxChannels": 16
+            }
+          ],
+          "weightKilogram": 10.6,
+          "powerWatt": 250,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1pDFHQ3JxZ1r-KZgKeUGFb4spzjQsMpND/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Blinder",
           "name": "B BLINDED",
           "modes": [
@@ -27688,7 +28528,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.luxibel.com/product/blinders/b-blinded1",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1xkCHzUYoFJkunfrmZl8QpDwPHS3jsLyb/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -27948,8 +28788,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.luxibel.com/product/continued/b-par105rgbw-v2",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1d3kFm1DH8kwLHXE5aMVWiZeYP3-cDITF/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1mHxR1CXqn-94vXwSP4rkw1eBWmfUv_y0/view"
         },
         {
           "type": "Par",
@@ -28014,8 +28854,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.luxibel.com/product/end-of-life/b-par180rgbw-v2-ip66",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1vFEU2NkjC_JhSzwqofoT-sBgqeG-wOUN/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1_pjlUu9uJDyxqXlrdGgMrjdoNWihsGZR/view"
         },
         {
           "type": "Par",
@@ -28044,7 +28884,7 @@
           "manualUrl": "https://www.luxibel.com/product/continued/b-par360z",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1FMtzO2HgySeUVLaR8YwOQp8h32LLr4oK/view"
         },
         {
           "type": "Par",
@@ -28642,7 +29482,7 @@
               "dmxChannels": 2
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 2.5,
           "powerWatt": 28,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.martin.com/en/products/atomic-colors",
@@ -28717,7 +29557,7 @@
               "dmxChannels": 108
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.4,
           "powerWatt": 180,
           "luminousFluxLumen": 2500,
           "manualUrl": "https://www.martin.com/en-US/products/mac-one",
@@ -28738,7 +29578,7 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 1.2,
           "powerWatt": 28,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.martin.com/en/products/vdo-fatron-20",
@@ -28759,7 +29599,7 @@
               "dmxChannels": 40
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 1.2,
           "powerWatt": 33,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.martin.com/en/products/vdo-sceptron-10",
@@ -28902,7 +29742,7 @@
               "dmxChannels": 23
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.5,
           "powerWatt": 500,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.martin.com/elp-manet",
@@ -28923,7 +29763,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.8,
           "powerWatt": 300,
           "luminousFluxLumen": 3500,
           "manualUrl": "https://www.martin.com/elp-par",
@@ -28944,7 +29784,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.5,
           "powerWatt": 300,
           "luminousFluxLumen": 3500,
           "manualUrl": "https://www.martin.com/elp-par-ip",
@@ -28965,7 +29805,7 @@
               "dmxChannels": 10
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.7,
           "powerWatt": 260,
           "luminousFluxLumen": 6900,
           "manualUrl": "https://www.martin.com/elp-cl",
@@ -29007,7 +29847,7 @@
               "dmxChannels": 1
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.7,
           "powerWatt": 260,
           "luminousFluxLumen": 7000,
           "manualUrl": "https://www.martin.com/elp-ww",
@@ -29227,7 +30067,7 @@
               "dmxChannels": 27
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.2,
           "powerWatt": 750,
           "luminousFluxLumen": 12700,
           "manualUrl": "https://www.martin.com/en/products/mac-quantum-profile",
@@ -29295,7 +30135,7 @@
           "luminousFluxLumen": 26000,
           "manualUrl": "https://pssl.com/products/martin-mac-viper-profile-moving-head-with-2-unit-flightcase",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1rv38uwX8i-gXsC4Zk4SxySPDNgNI_mNK/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -29361,7 +30201,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 22.4,
           "powerWatt": 320,
           "luminousFluxLumen": 5000,
           "manualUrl": "https://www.martin.com/en/products/mac-250-krypton",
@@ -29474,7 +30314,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.5,
           "powerWatt": 3000,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.martin.com/en/products/atomic-3000-dmx",
@@ -29495,12 +30335,12 @@
               "dmxChannels": 33
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.8,
           "powerWatt": 740,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.martin.com/en/products/mac-atomic-led",
           "dmxChartUrl": "https://www.martin.com/en/products/mac-atomic-led",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1a2Ufyv2ZmUvLD_hTndZHerLm6OBncV1g/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -29512,7 +30352,7 @@
               "dmxChannels": 18
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.3,
           "powerWatt": 0,
           "luminousFluxLumen": 3900,
           "manualUrl": "https://fullcompass.com/prod/610156-martin-pro-era-150-wash-moving-head-led-wash-fixture-with-zoom",
@@ -29575,7 +30415,7 @@
               "dmxChannels": 10
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 31.5,
           "powerWatt": 750,
           "luminousFluxLumen": 12000,
           "manualUrl": "https://www.martin.com/en/products/mac-600",
@@ -29596,7 +30436,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.6,
           "powerWatt": 260,
           "luminousFluxLumen": 3850,
           "manualUrl": "https://www.martin.com/en/products/mac-aura",
@@ -29617,7 +30457,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 6.5,
           "powerWatt": 400,
           "luminousFluxLumen": 6000,
           "manualUrl": "https://www.martin.com/en/products/mac-aura-xb",
@@ -29675,7 +30515,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.5,
           "powerWatt": 0,
           "luminousFluxLumen": 11000,
           "manualUrl": "https://soundpro.com/products/martin-lighting-90234050hu",
@@ -29805,7 +30645,7 @@
               "dmxChannels": 512
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.6,
           "powerWatt": 560,
           "luminousFluxLumen": 13000,
           "manualUrl": "https://www.martin.com/en/products/mac-aura-pxl",
@@ -29842,7 +30682,7 @@
               "dmxChannels": 851
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.8,
           "powerWatt": 1120,
           "luminousFluxLumen": 27000,
           "manualUrl": "https://soundpro.com/products/martin-lighting-mar-90250405hu",
@@ -30376,6 +31216,47 @@
       ]
     },
     {
+      "name": "Phaenon",
+      "products": [
+        {
+          "type": "Laser",
+          "name": "Accurate",
+          "modes": [],
+          "weightKilogram": 5,
+          "powerWatt": 300,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1Y8UyHBgOtQ6dM9657neaOBVWan8d5yjg/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Laser",
+          "name": "X AT",
+          "modes": [],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1X7LO6LQWzGPSUwR4Dmtge6t5OXBdlNKe/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Laser",
+          "name": "X mini & pro",
+          "modes": [],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/15Nb1cNByabOPQSPOd7Pp_4N2NBGJKpwF/view",
+          "dmxChartDriveUrl": ""
+        }
+      ]
+    },
+    {
       "name": "Philips Color Kinetics",
       "products": [
         {
@@ -30430,7 +31311,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.docs.colorkinetics.com/support/datasheets/iW_Graze_MX_Powercore_60x30_SpecSheet.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1X8J12JnP3hOGjNfMbvQN2eGboCjr5QmR/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -30571,7 +31452,7 @@
           "type": "Retro",
           "name": "S-TRIBE",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 7.5,
           "powerWatt": 280,
           "luminousFluxLumen": 0,
           "manualUrl": "https://portmanlights.com/products/s-tribuo",
@@ -30684,7 +31565,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 470,
           "luminousFluxLumen": 0,
           "manualUrl": "http://www.pr-lighting.com/upload/2016-08-18/XR230BEAM_User_Manual.pdf",
@@ -30910,7 +31791,7 @@
               "dmxChannels": 15
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.5,
           "powerWatt": 350,
           "luminousFluxLumen": 0,
           "manualUrl": "http://www.pr-lighting.com/upload/2016-06-14/XLED1061_User_Manual.pdf",
@@ -30943,7 +31824,7 @@
               "dmxChannels": 81
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.6,
           "powerWatt": 900,
           "luminousFluxLumen": 0,
           "manualUrl": "",
@@ -31049,7 +31930,7 @@
           "type": "Barre LED",
           "name": "HaluStrip Duo",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 200,
           "luminousFluxLumen": 3086,
           "manualUrl": "https://prolights.it/en/product/HALUSTRIPDUO",
@@ -31161,12 +32042,12 @@
               "dmxChannels": 20
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.5,
           "powerWatt": 238,
           "luminousFluxLumen": 5600,
           "manualUrl": "https://gobo.dk/Files/Images/Ecom/JETSPOT120_/techdocs/Jetspot120_USER_MANUAL_EN.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1kZgoRrRg-_z3sLFnl20GaMG4JVXy2q9n/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -31293,7 +32174,7 @@
               "dmxChannels": 18
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 2.8,
           "powerWatt": 65,
           "luminousFluxLumen": 2500,
           "manualUrl": "https://www.prolights.it/en/product/ECLPARIPSFC",
@@ -31911,7 +32792,7 @@
               "dmxChannels": 21
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.3,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://pssl.com/products/robe-spikie-rgbw-led-beam-moving-light-set-of-8",
@@ -31932,7 +32813,7 @@
               "dmxChannels": 41
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 26.5,
           "powerWatt": 500,
           "luminousFluxLumen": 23400,
           "manualUrl": "",
@@ -32021,7 +32902,7 @@
               "dmxChannels": 51
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 29.9,
           "powerWatt": 750,
           "luminousFluxLumen": 23000,
           "manualUrl": "https://www.robe.cz/ipainte-ltm-wb",
@@ -32046,7 +32927,7 @@
               "dmxChannels": 58
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.2,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://cdn.aws.robe.cz/print/en_product_6152.pdf",
@@ -32104,7 +32985,7 @@
           "type": "Decorative lighting",
           "name": "PATT 2013",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 7.2,
           "powerWatt": 750,
           "luminousFluxLumen": 0,
           "manualUrl": "",
@@ -32116,7 +32997,7 @@
           "type": "Decorative lighting",
           "name": "PATT 2017",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 2.3,
           "powerWatt": 210,
           "luminousFluxLumen": 0,
           "manualUrl": "",
@@ -32169,7 +33050,7 @@
               "dmxChannels": 28
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 3.8,
           "powerWatt": 240,
           "luminousFluxLumen": 0,
           "manualUrl": "",
@@ -32215,7 +33096,7 @@
               "dmxChannels": 35
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.4,
           "powerWatt": 45,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robelighting.com/footsie1-mc",
@@ -32240,7 +33121,7 @@
               "dmxChannels": 35
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.4,
           "powerWatt": 45,
           "luminousFluxLumen": 2470,
           "manualUrl": "https://www.robelighting.de/res/web/downloads/catalogues/ROBE_Footsie_range_leaflet_online_version.pdf",
@@ -32265,7 +33146,7 @@
               "dmxChannels": 23
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.4,
           "powerWatt": 45,
           "luminousFluxLumen": 3620,
           "manualUrl": "https://www.robelighting.de/res/web/downloads/catalogues/ROBE_Footsie_range_leaflet_online_version.pdf",
@@ -32290,7 +33171,7 @@
               "dmxChannels": 18
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.4,
           "powerWatt": 45,
           "luminousFluxLumen": 3557,
           "manualUrl": "https://www.robelighting.de/res/web/downloads/catalogues/ROBE_Footsie_range_leaflet_online_version.pdf",
@@ -32315,7 +33196,7 @@
               "dmxChannels": 49
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.1,
           "powerWatt": 85,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robe.cz/footsie2-mc",
@@ -32340,7 +33221,7 @@
               "dmxChannels": 49
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.1,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robelighting.de/res/web/downloads/catalogues/ROBE_Footsie_range_leaflet_online_version.pdf",
@@ -32365,7 +33246,7 @@
               "dmxChannels": 33
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.1,
           "powerWatt": 0,
           "luminousFluxLumen": 7240,
           "manualUrl": "https://www.robelighting.de/res/web/downloads/catalogues/ROBE_Footsie_range_leaflet_online_version.pdf",
@@ -32390,7 +33271,7 @@
               "dmxChannels": 26
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.1,
           "powerWatt": 0,
           "luminousFluxLumen": 7115,
           "manualUrl": "https://www.robelighting.de/res/web/downloads/catalogues/ROBE_Footsie_range_leaflet_online_version.pdf",
@@ -32461,7 +33342,7 @@
               "dmxChannels": 36
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 22.6,
           "powerWatt": 750,
           "luminousFluxLumen": 10320,
           "manualUrl": "",
@@ -32581,7 +33462,7 @@
               "dmxChannels": 128
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 29.3,
           "powerWatt": 600,
           "luminousFluxLumen": 10500,
           "manualUrl": "",
@@ -32618,7 +33499,7 @@
               "dmxChannels": 81
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.3,
           "powerWatt": 300,
           "luminousFluxLumen": 5300,
           "manualUrl": "",
@@ -32655,7 +33536,7 @@
               "dmxChannels": 128
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 18.1,
           "powerWatt": 600,
           "luminousFluxLumen": 10500,
           "manualUrl": "",
@@ -32692,7 +33573,7 @@
               "dmxChannels": 98
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.7,
           "powerWatt": 320,
           "luminousFluxLumen": 5300,
           "manualUrl": "",
@@ -32743,7 +33624,7 @@
           "manualUrl": "https://www.robe.cz/t10-fresnel",
           "dmxChartUrl": "https://www.robe.cz/res/downloads/dmx_charts/Robin_T10_Profile_PC_Fresnel_DMX_charts.pdf",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1dOac2733cOsaiBjkE0-N6sTmUbfH99Jg/view"
         },
         {
           "type": "Moving head PC (rapid-change objective)",
@@ -32788,7 +33669,7 @@
           "manualUrl": "https://www.robe.cz/t10-pc",
           "dmxChartUrl": "https://www.robe.cz/res/downloads/dmx_charts/Robin_T10_Profile_PC_Fresnel_DMX_charts.pdf",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1dOac2733cOsaiBjkE0-N6sTmUbfH99Jg/view"
         },
         {
           "type": "Moving head profile (rapid-change objective)",
@@ -32827,13 +33708,13 @@
               "dmxChannels": 1
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.9,
           "powerWatt": 275,
           "luminousFluxLumen": 8300,
           "manualUrl": "https://www.robe.cz/t10-profile",
           "dmxChartUrl": "https://www.robe.cz/res/downloads/dmx_charts/Robin_T10_Profile_PC_Fresnel_DMX_charts.pdf",
           "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1dOac2733cOsaiBjkE0-N6sTmUbfH99Jg/view"
         },
         {
           "type": "PC",
@@ -32852,7 +33733,7 @@
               "dmxChannels": 36
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 22.6,
           "powerWatt": 750,
           "luminousFluxLumen": 9939,
           "manualUrl": "",
@@ -32989,7 +33870,7 @@
               "dmxChannels": 51
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 28.2,
           "powerWatt": 950,
           "luminousFluxLumen": 34000,
           "manualUrl": "",
@@ -33022,7 +33903,7 @@
               "dmxChannels": 51
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 29.4,
           "powerWatt": 950,
           "luminousFluxLumen": 34000,
           "manualUrl": "",
@@ -33134,7 +34015,7 @@
               "dmxChannels": 45
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 19.6,
           "powerWatt": 440,
           "luminousFluxLumen": 15200,
           "manualUrl": "",
@@ -33159,7 +34040,7 @@
               "dmxChannels": 53
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 24.3,
           "powerWatt": 750,
           "luminousFluxLumen": 10075,
           "manualUrl": "",
@@ -33184,7 +34065,7 @@
               "dmxChannels": 37
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.5,
           "powerWatt": 750,
           "luminousFluxLumen": 10075,
           "manualUrl": "",
@@ -33329,7 +34210,7 @@
               "dmxChannels": 52
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 24.3,
           "powerWatt": 640,
           "luminousFluxLumen": 13600,
           "manualUrl": "",
@@ -33367,7 +34248,7 @@
               "dmxChannels": 29
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.2,
           "powerWatt": 220,
           "luminousFluxLumen": 5300,
           "manualUrl": "https://www.robe.cz/res/downloads/catalogues/ROBE_CUETE_leaflet_online_version.pdf",
@@ -33441,7 +34322,7 @@
               "dmxChannels": 1
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 440,
           "luminousFluxLumen": 11960,
           "manualUrl": "",
@@ -33466,7 +34347,7 @@
               "dmxChannels": 36
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 20.8,
           "powerWatt": 480,
           "luminousFluxLumen": 10400,
           "manualUrl": "",
@@ -33511,7 +34392,7 @@
               "dmxChannels": 28
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.9,
           "powerWatt": 275,
           "luminousFluxLumen": 8300,
           "manualUrl": "https://www.robe.cz/t10-profile",
@@ -33556,7 +34437,7 @@
               "dmxChannels": 28
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.7,
           "powerWatt": 420,
           "luminousFluxLumen": 12000,
           "manualUrl": "https://robe.cz/api/robe/pdfs/en/product/4533",
@@ -33585,7 +34466,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.8,
           "powerWatt": 750,
           "luminousFluxLumen": 18000,
           "manualUrl": "https://www.robe.cz/arianne-6",
@@ -33648,7 +34529,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.9,
           "powerWatt": 280,
           "luminousFluxLumen": 4400,
           "manualUrl": "https://www.robe.cz/api/robe/pdfs/en/product/4921",
@@ -33673,7 +34554,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.5,
           "powerWatt": 450,
           "luminousFluxLumen": 7800,
           "manualUrl": "https://www.robe.cz/ibeam-350",
@@ -33747,7 +34628,7 @@
               "dmxChannels": 16
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.7,
           "powerWatt": 220,
           "luminousFluxLumen": 3550,
           "manualUrl": "",
@@ -33772,7 +34653,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 9.9,
           "powerWatt": 450,
           "luminousFluxLumen": 8200,
           "manualUrl": "",
@@ -33797,7 +34678,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 10.6,
           "powerWatt": 550,
           "luminousFluxLumen": 12500,
           "manualUrl": "https://www.robe.cz/ledbeam-400",
@@ -33850,7 +34731,7 @@
               "dmxChannels": 104
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.3,
           "powerWatt": 600,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robe.cz/pdfs/product/667",
@@ -33871,7 +34752,7 @@
               "dmxChannels": 32
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.2,
           "powerWatt": 600,
           "luminousFluxLumen": 7200,
           "manualUrl": "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_WTF.pdf",
@@ -33950,7 +34831,7 @@
               "dmxChannels": 50
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robe.cz/arianne-4",
@@ -34266,7 +35147,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 2700,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/followspots/cyrano.html",
@@ -34517,7 +35398,7 @@
               "dmxChannels": 8
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.6,
           "powerWatt": 130,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/followspots/SULLY_1156.html",
@@ -34554,7 +35435,7 @@
               "dmxChannels": 8
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 15.6,
           "powerWatt": 130,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/followspots/SULLY_1156.html",
@@ -34752,7 +35633,7 @@
           "type": "Fresnel / PC",
           "name": "310H",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 7.7,
           "powerWatt": 1000,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/singlelenslum/310h.html",
@@ -34812,7 +35693,7 @@
           "type": "Fresnel / PC",
           "name": "LUTIN 306",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 7.2,
           "powerWatt": 1000,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/singlelenslum/lutin.html",
@@ -34846,7 +35727,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/Product_Specifications/Fiches_EN/Standard/DSEN370_305LF_CW.pdf",
           "dmxChartUrl": "https://www.robertjuliat.com/singlelenslum/SULLY_305L.html",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1YhyXjYe1YaERxRIrVJNEfYiKpJdLJ5Nm/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -34875,7 +35756,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/Product_Specifications/Fiches_EN/Standard/DSEN369_305LF_WW.pdf",
           "dmxChartUrl": "https://www.robertjuliat.com/singlelenslum/SULLY_305L.html",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1ctcHagSakEKtGTEuoe0Y6YHygQL8giiQ/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -34907,7 +35788,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 11.4,
           "powerWatt": 175,
           "luminousFluxLumen": 7730,
           "manualUrl": "https://www.robertjuliat.com/singlelenslum/SULLY_315L-4C.html",
@@ -34960,7 +35841,7 @@
               "dmxChannels": 8
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 19.2,
           "powerWatt": 591,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/profilespots/BIZET_670SX.html",
@@ -34989,7 +35870,7 @@
               "dmxChannels": 8
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 25.8,
           "powerWatt": 591,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/profilespots/BIZET_771SX.html",
@@ -35072,7 +35953,7 @@
               "dmxChannels": 24
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.8,
           "powerWatt": 175,
           "luminousFluxLumen": 7730,
           "manualUrl": "https://www.robertjuliat.com/profilespots/SULLY_650SX-4C.html",
@@ -35101,7 +35982,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.2,
           "powerWatt": 130,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/profilespots/SULLY_650SX.html",
@@ -35130,7 +36011,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.2,
           "powerWatt": 130,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/profilespots/SULLY_650SX.html",
@@ -35171,7 +36052,7 @@
               "dmxChannels": 6
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 10.2,
           "powerWatt": 130,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/profilespots/TIBO-HE_553_115W-LED.html",
@@ -35339,7 +36220,7 @@
               "dmxChannels": 88
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 159,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/ambiance_lighting/dalis864.html",
@@ -35368,7 +36249,7 @@
               "dmxChannels": 44
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.8,
           "powerWatt": 76,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/ambiance_lighting/dalis864.html",
@@ -35397,7 +36278,7 @@
               "dmxChannels": 40
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.2,
           "powerWatt": 133,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.robertjuliat.com/ambiance_lighting/dalis863.html",
@@ -35524,6 +36405,40 @@
           "manualUrl": "https://us.rosco.com/en/product/miro-cube-2-wnc",
           "dmxChartUrl": "",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        }
+      ]
+    },
+    {
+      "name": "RTI",
+      "products": [
+        {
+          "type": "Laser",
+          "name": "NEO SIX",
+          "modes": [
+            {
+              "name": "60 channels",
+              "dmxChannels": 60
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1Otg3x4M7e7aXHKIyk-LD0qwpuO9dCx1i/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Laser",
+          "name": "PIKO",
+          "modes": [],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1_LdOcM35C5U2QV9QU7NTnAAN8A09ivtb/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -35698,7 +36613,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://media.musson.com/mti/docs/p/l/plfresnel1_mkii_data_090115na_eua.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1QALUsn9A2MrvhpVFczeVL-wcX0FdeYzw/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -35747,7 +36662,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://media.musson.com/mti/docs/p/l/plprofile1mkii_users_0_01sept15.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1V_LXj4KKx_4jVjcwVdTz39O7ai5S_0JE/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -35824,7 +36739,7 @@
           "type": "Pixel Driver",
           "name": "ILD",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 1.2,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://sgmlight.com/products/ild",
@@ -35848,7 +36763,7 @@
           "type": "Pixel Tube",
           "name": "LT-200",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 1.1,
           "powerWatt": 44,
           "luminousFluxLumen": 0,
           "manualUrl": "https://sgmlight.com/products/lt-200",
@@ -35903,6 +36818,71 @@
         },
         {
           "type": "Strobe",
+          "name": "Q-10",
+          "modes": [
+            {
+              "name": "10 channels CTC",
+              "dmxChannels": 10
+            },
+            {
+              "name": "21 channels Studio",
+              "dmxChannels": 21
+            },
+            {
+              "name": "27 channels",
+              "dmxChannels": 27
+            },
+            {
+              "name": "3 channels CTC",
+              "dmxChannels": 3
+            },
+            {
+              "name": "30 channels Strobe",
+              "dmxChannels": 30
+            },
+            {
+              "name": "32 channels Strobe",
+              "dmxChannels": 32
+            },
+            {
+              "name": "35 channels RAW",
+              "dmxChannels": 35
+            },
+            {
+              "name": "4 channels RAW",
+              "dmxChannels": 4
+            },
+            {
+              "name": "52 channels",
+              "dmxChannels": 52
+            },
+            {
+              "name": "6 channels CTC",
+              "dmxChannels": 6
+            },
+            {
+              "name": "6 channels RAW",
+              "dmxChannels": 6
+            },
+            {
+              "name": "8 channels RAW",
+              "dmxChannels": 8
+            },
+            {
+              "name": "9 channels Strobe",
+              "dmxChannels": 9
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1T-EYCsw7EbjKheq-3L4yeT8xUShRUi9R/view"
+        },
+        {
+          "type": "Strobe",
           "name": "Q-2",
           "modes": [],
           "weightKilogram": 0,
@@ -35922,8 +36902,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://sgmlight.com/products/q-7",
           "dmxChartUrl": "https://sgmlight.com/products/q-7",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/1MVKYfqV7uqsQR5kUET6yoRvPxqnyv6AH/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1barhy0ajpD7qhGHalfK0NNn9fIgjeT25/view"
         },
         {
           "type": "Strobe",
@@ -35958,7 +36938,7 @@
               "dmxChannels": 52
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 13.5,
           "powerWatt": 0,
           "luminousFluxLumen": 0,
           "manualUrl": "https://sgmlight.com/products/q-8",
@@ -36075,7 +37055,7 @@
               "dmxChannels": 9
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 14.5,
           "powerWatt": 0,
           "luminousFluxLumen": 18297,
           "manualUrl": "https://sgmlight.com/products/p-6",
@@ -36244,7 +37224,7 @@
               "dmxChannels": 1
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.2,
           "powerWatt": 240,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/flex-3",
@@ -36265,7 +37245,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 4.1,
           "powerWatt": 50,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/pixel-bar-12",
@@ -36282,7 +37262,7 @@
               "dmxChannels": 72
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.2,
           "powerWatt": 90,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/pixel-bar-18",
@@ -36303,7 +37283,7 @@
               "dmxChannels": 9
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.5,
           "powerWatt": 210,
           "luminousFluxLumen": 2800,
           "manualUrl": "https://www.highlite.com/expression-33000",
@@ -36324,7 +37304,7 @@
               "dmxChannels": 19
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 16.5,
           "powerWatt": 350,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/nebula-300",
@@ -36349,7 +37329,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 10.8,
           "powerWatt": 450,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/phantom-1220",
@@ -36366,7 +37346,7 @@
               "dmxChannels": 14
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 250,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/phantom-180",
@@ -36412,7 +37392,7 @@
               "dmxChannels": 17
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 17.2,
           "powerWatt": 380,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/polar-340",
@@ -36429,7 +37409,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 5.4,
           "powerWatt": 150,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/cameleon-flood",
@@ -36454,7 +37434,7 @@
               "dmxChannels": 4
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 12.5,
           "powerWatt": 530,
           "luminousFluxLumen": 8800,
           "manualUrl": "https://www.highlite.com/helix-s5000",
@@ -36475,7 +37455,7 @@
               "dmxChannels": 3
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 7.5,
           "powerWatt": 450,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.highlite.com/titan-strobe",
@@ -38707,8 +39687,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.starway.fr",
           "dmxChartUrl": "https://www.starway.fr",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/10MwkeRgelWfJFPWS2MSWG7WlbSk-Q7Ii/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1oiIzbdTDef9bni4KWm0gKMjxmC8ct3He/view"
         },
         {
           "type": "Beam",
@@ -38719,7 +39699,7 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/servo-beam-10r",
           "dmxChartUrl": "https://www.star-way.com/dmx/servo-beam-10r",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/12pyn1z5TNjXCVVuLuKt7obeyAHz-FDtu/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -38731,14 +39711,14 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/servo-beam-5r",
           "dmxChartUrl": "https://www.star-way.com/dmx/servo-beam-5r",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1700dLH8nMJy3zih2qiFX2ywzgse41jfZ/view",
           "dmxChartDriveUrl": ""
         },
         {
           "type": "Blinder",
           "name": "Lusory 2",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 5.5,
           "powerWatt": 200,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/lusory-2",
@@ -38750,7 +39730,7 @@
           "type": "Blinder",
           "name": "Lusory 4",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 10.5,
           "powerWatt": 400,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/lusory-4",
@@ -38762,7 +39742,7 @@
           "type": "LED Bar",
           "name": "Ariane",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 8.2,
           "powerWatt": 180,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/ariane",
@@ -38774,12 +39754,70 @@
           "type": "LED Bar",
           "name": "Ariane 2",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 8.5,
           "powerWatt": 200,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/ariane-2",
           "dmxChartUrl": "https://www.star-way.com/dmx/ariane-2-std",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "LED Bar",
+          "name": "StickKolor 1210UHD",
+          "modes": [
+            {
+              "name": "10 channel",
+              "dmxChannels": 10
+            },
+            {
+              "name": "6 channel",
+              "dmxChannels": 6
+            },
+            {
+              "name": "72 channel",
+              "dmxChannels": 72
+            },
+            {
+              "name": "76 channel",
+              "dmxChannels": 76
+            },
+            {
+              "name": "8 channel",
+              "dmxChannels": 8
+            }
+          ],
+          "weightKilogram": 6.2,
+          "powerWatt": 145,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1WLFCwdq70B_hfgDOY1qtQ5INf3duWccu/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "LED Flood",
+          "name": "ArchiKolor 150FC",
+          "modes": [
+            {
+              "name": "3 channel",
+              "dmxChannels": 3
+            },
+            {
+              "name": "4 channel",
+              "dmxChannels": 4
+            },
+            {
+              "name": "5 channel",
+              "dmxChannels": 5
+            }
+          ],
+          "weightKilogram": 9.2,
+          "powerWatt": 180,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1XiHPUWYd0yvqaa4pP3_tEic_FJ2bLRsS/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -38792,6 +39830,44 @@
           "manualUrl": "https://www.star-way.com/vega",
           "dmxChartUrl": "https://www.star-way.com/dmx/vega-std",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Moving Head",
+          "name": "Baracca",
+          "modes": [
+            {
+              "name": "Extended (EXT)",
+              "dmxChannels": 31
+            },
+            {
+              "name": "Standard (STD)",
+              "dmxChannels": 22
+            }
+          ],
+          "weightKilogram": 0,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/1JycU6E5Q3L3LGzZQUL7Fr0ilhb4ydb6B/view"
+        },
+        {
+          "type": "Moving Head",
+          "name": "Servo Dot 60 HD",
+          "modes": [
+            {
+              "name": "15 channels (16 bit)",
+              "dmxChannels": 15
+            }
+          ],
+          "weightKilogram": 5,
+          "powerWatt": 100,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1YcLnUsDOr8r0pacWArgqPBwb2vcp1tm-/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -38831,10 +39907,35 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "PAR",
+          "name": "F1Kolor HD",
+          "modes": [
+            {
+              "name": "4 channel",
+              "dmxChannels": 4
+            },
+            {
+              "name": "6 channel",
+              "dmxChannels": 6
+            },
+            {
+              "name": "7 channel",
+              "dmxChannels": 7
+            }
+          ],
+          "weightKilogram": 1.7,
+          "powerWatt": 16,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1kXoay-OhjszqRYnFJu3IOr9wNzc7Vhwt/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Projecteur outdoor HD",
           "name": "Astra 105 HDL New",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 3.8,
           "powerWatt": 105,
           "luminousFluxLumen": 3511,
           "manualUrl": "https://starway.eu/en/produits/astra-105-hdl",
@@ -38846,7 +39947,7 @@
           "type": "Projecteur outdoor HD",
           "name": "Astra 180 HDL New",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 5.5,
           "powerWatt": 180,
           "luminousFluxLumen": 6334,
           "manualUrl": "https://starway.eu/en/produits/astra-180-hdl",
@@ -38858,7 +39959,7 @@
           "type": "Projecteur outdoor HD",
           "name": "Astra 270 HDL New",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 3.8,
           "powerWatt": 270,
           "luminousFluxLumen": 10770,
           "manualUrl": "https://starway.eu/en/produits/astra-270-hdl",
@@ -38894,7 +39995,7 @@
           "type": "Projecteur sur batterie",
           "name": "ULYS New",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 5.1,
           "powerWatt": 0,
           "luminousFluxLumen": 2467,
           "manualUrl": "https://starway.eu/fr/ulys",
@@ -38906,7 +40007,7 @@
           "type": "Projecteur theatre (serie Heritage)",
           "name": "Fresnel 250 New",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 6.2,
           "powerWatt": 330,
           "luminousFluxLumen": 10239,
           "manualUrl": "https://starway.eu/en/fresnel-250",
@@ -39023,6 +40124,43 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "Strobe",
+          "name": "StrobeLite 4000",
+          "modes": [
+            {
+              "name": "1 channel",
+              "dmxChannels": 1
+            },
+            {
+              "name": "16 channel",
+              "dmxChannels": 16
+            },
+            {
+              "name": "3 channel",
+              "dmxChannels": 3
+            },
+            {
+              "name": "4 channel",
+              "dmxChannels": 4
+            },
+            {
+              "name": "6 channel",
+              "dmxChannels": 6
+            },
+            {
+              "name": "7 channel",
+              "dmxChannels": 7
+            }
+          ],
+          "weightKilogram": 9.5,
+          "powerWatt": 1000,
+          "luminousFluxLumen": 37000,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1aasOip8iXkAsjB4dypWDymo29ca5Ktek/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Wash",
           "name": "Daytona",
           "modes": [],
@@ -39032,6 +40170,63 @@
           "manualUrl": "https://www.starway.fr",
           "dmxChartUrl": "https://www.starway.fr",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Wash",
+          "name": "MegaKolor",
+          "modes": [
+            {
+              "name": "13 channels",
+              "dmxChannels": 13
+            },
+            {
+              "name": "15 channels",
+              "dmxChannels": 15
+            },
+            {
+              "name": "15 channels Pix2",
+              "dmxChannels": 15
+            },
+            {
+              "name": "18 channels",
+              "dmxChannels": 18
+            },
+            {
+              "name": "3 channels",
+              "dmxChannels": 3
+            },
+            {
+              "name": "34 channels",
+              "dmxChannels": 34
+            },
+            {
+              "name": "4 channels",
+              "dmxChannels": 4
+            },
+            {
+              "name": "5 channels",
+              "dmxChannels": 5
+            },
+            {
+              "name": "6 channels",
+              "dmxChannels": 6
+            },
+            {
+              "name": "9 channels",
+              "dmxChannels": 9
+            },
+            {
+              "name": "9 channels Pix1",
+              "dmxChannels": 9
+            }
+          ],
+          "weightKilogram": 11.5,
+          "powerWatt": 330,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1q7KoSV5oUbn1aVzkzyHM7TY04RxOClel/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -39050,7 +40245,7 @@
           "type": "Wash",
           "name": "Servo Color 600",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 11.5,
           "powerWatt": 250,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/servo-color-600",
@@ -39059,10 +40254,117 @@
           "dmxChartDriveUrl": ""
         },
         {
+          "type": "Wash",
+          "name": "Servo Color 770",
+          "modes": [
+            {
+              "name": "PERSON1 - 8 bits",
+              "dmxChannels": 10
+            },
+            {
+              "name": "PERSON2 - 16 bits",
+              "dmxChannels": 21
+            },
+            {
+              "name": "PERSON5 - 16 bits full control 2",
+              "dmxChannels": 34
+            }
+          ],
+          "weightKilogram": 10,
+          "powerWatt": 350,
+          "luminousFluxLumen": 4000,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1iuC5VA7q5r4rqLDQBDTs11SVuMiX0st0/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Wash",
+          "name": "ToneKolor 2412HD",
+          "modes": [
+            {
+              "name": "10 channel",
+              "dmxChannels": 10
+            },
+            {
+              "name": "5 channel",
+              "dmxChannels": 5
+            },
+            {
+              "name": "7 channel",
+              "dmxChannels": 7
+            }
+          ],
+          "weightKilogram": 7.5,
+          "powerWatt": 300,
+          "luminousFluxLumen": 6600,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1XI23tRjASc89xf_DyUqjK-_nmOMq1JmW/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Wash",
+          "name": "ToneKolor 4406HD",
+          "modes": [
+            {
+              "name": "1 channel",
+              "dmxChannels": 1
+            },
+            {
+              "name": "10 channels D",
+              "dmxChannels": 10
+            },
+            {
+              "name": "10 channels F",
+              "dmxChannels": 10
+            },
+            {
+              "name": "14 channels D",
+              "dmxChannels": 14
+            },
+            {
+              "name": "15 channels F",
+              "dmxChannels": 15
+            },
+            {
+              "name": "2 channels",
+              "dmxChannels": 2
+            },
+            {
+              "name": "3 channels",
+              "dmxChannels": 3
+            },
+            {
+              "name": "4 channels",
+              "dmxChannels": 4
+            },
+            {
+              "name": "6 channels",
+              "dmxChannels": 6
+            },
+            {
+              "name": "8 channels F",
+              "dmxChannels": 8
+            },
+            {
+              "name": "9 channels F",
+              "dmxChannels": 9
+            }
+          ],
+          "weightKilogram": 9,
+          "powerWatt": 260,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1zrFJXd95ULlkb074WLVqPu1X4gWUbPVe/view",
+          "dmxChartDriveUrl": ""
+        },
+        {
           "type": "Wash IP65",
           "name": "FullKolor HD",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 4.5,
           "powerWatt": 150,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/fullkolor-hd",
@@ -39074,7 +40376,7 @@
           "type": "Wash IP65",
           "name": "UrbanKolor",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 6.5,
           "powerWatt": 180,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.star-way.com/urbankolor",
@@ -39108,7 +40410,7 @@
           "luminousFluxLumen": 24000,
           "manualUrl": "https://theatrecrafts.com/archive/documents/FresneliteUSA.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1CVJOe-f3AhE0QimMjnlJyfPlegnmLPX_/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -39120,7 +40422,7 @@
           "luminousFluxLumen": 46000,
           "manualUrl": "https://theatrecrafts.com/archive/documents/FresneliteUSA.pdf",
           "dmxChartUrl": "",
-          "manualDriveUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1CVJOe-f3AhE0QimMjnlJyfPlegnmLPX_/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -39197,7 +40499,7 @@
           "type": "Bar",
           "name": "Archibar 250",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 8.7,
           "powerWatt": 345,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.studiodue.com/archibar-250",
@@ -39251,6 +40553,18 @@
           "manualUrl": "https://www.studiodue.com/citycolor-led",
           "dmxChartUrl": "https://www.studiodue.com/dmx/citycolor-led",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Wash",
+          "name": "CP Color 400",
+          "modes": [],
+          "weightKilogram": 22,
+          "powerWatt": 0,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1sFfL2MFkeKV2E2KEeJlaCXedWUeEZig3/view",
           "dmxChartDriveUrl": ""
         },
         {
@@ -39368,7 +40682,7 @@
           "type": "Moving Head",
           "name": "LED Beam 100",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 5.5,
           "powerWatt": 120,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.urc.nl/products",
@@ -39404,12 +40718,41 @@
           "type": "Static Wash",
           "name": "Light Up (Battery)",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 5.2,
           "powerWatt": 60,
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.urc.nl/products",
           "dmxChartUrl": "https://www.urc.nl/products",
           "manualDriveUrl": "",
+          "dmxChartDriveUrl": ""
+        },
+        {
+          "type": "Strobe",
+          "name": "LED Strobe 900",
+          "modes": [
+            {
+              "name": "11 channel",
+              "dmxChannels": 11
+            },
+            {
+              "name": "3 channel",
+              "dmxChannels": 3
+            },
+            {
+              "name": "5 channel",
+              "dmxChannels": 5
+            },
+            {
+              "name": "6 channel",
+              "dmxChannels": 6
+            }
+          ],
+          "weightKilogram": 4.5,
+          "powerWatt": 462,
+          "luminousFluxLumen": 0,
+          "manualUrl": "",
+          "dmxChartUrl": "",
+          "manualDriveUrl": "https://drive.google.com/file/d/1umS0haLjNTHkivsFR69zMEvCc1y-bQGW/view",
           "dmxChartDriveUrl": ""
         }
       ]
@@ -39946,8 +41289,8 @@
           "luminousFluxLumen": 0,
           "manualUrl": "https://www.castinfo.de/downloaditem/v/l/vl3000washdatasheet.pdf",
           "dmxChartUrl": "https://www.castinfo.de/downloaditem/v/l/vl3000washdatasheet.pdf",
-          "manualDriveUrl": "",
-          "dmxChartDriveUrl": ""
+          "manualDriveUrl": "https://drive.google.com/file/d/13n-w-6e6V5BShhAZEbez5T_Z_LdXo7XC/view",
+          "dmxChartDriveUrl": "https://drive.google.com/file/d/13n-w-6e6V5BShhAZEbez5T_Z_LdXo7XC/view"
         },
         {
           "type": "Wash",
@@ -39978,7 +41321,7 @@
               "dmxChannels": 77
             }
           ],
-          "weightKilogram": 0,
+          "weightKilogram": 23.5,
           "powerWatt": 1320,
           "luminousFluxLumen": 14000,
           "manualUrl": "https://www.vari-lite.com/global/products/v5led-wash",
@@ -40384,7 +41727,7 @@
           "type": "LED Fresnel",
           "name": "F8",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 4.3,
           "powerWatt": 100,
           "luminousFluxLumen": 0,
           "manualUrl": "https://zylight.com/f8-led-fresnel",
@@ -40408,7 +41751,7 @@
           "type": "LED Panel",
           "name": "IS3",
           "modes": [],
-          "weightKilogram": 0,
+          "weightKilogram": 5.4,
           "powerWatt": 220,
           "luminousFluxLumen": 0,
           "manualUrl": "https://zylight.com/is3",
@@ -40431,5 +41774,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-18T11:41:13.773Z"
+  "updatedAt": "2026-12-01T06:50:30.236Z"
 }
